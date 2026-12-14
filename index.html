@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gurpartap portfolio</title>
+<title>Gurpartap Singh Brar</title>
 <meta name="claude:search" content="A single-page personal portfolio for an IT managed services leader, with a portrait photo in the hero, key figures, current work on AI agents and automation, an about section with skills and certifications, a career timeline and a contact section. Bold condensed headings on white with a vermilion accent, and a dark night version. Like a resume or CV website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
@@ -120,7 +120,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <label for="nm">Name<input id="nm" name="nm" required autocomplete="name"></label>
 <label for="em">Email<input id="em" name="em" type="email" required autocomplete="email"></label>
 <label for="msg">Message<textarea id="msg" name="msg" required></textarea></label>
-<button class="btn main" type="submit">Send message</button>
+<button class="btn main" type="submit">Write email</button>
 <p id="sent" aria-live="polite"></p>
 </form>
 </div></section>
@@ -152,7 +152,7 @@ const T=[
 ['Feb 2022 to Mar 2024','Receiving and Freight Associate','The Home Depot Canada, Langley','Receiving, vendor returns and online order flow.']
 ];
 document.getElementById('tl').innerHTML=T.map(([y,r,c,d])=>`<li><time>${y}</time><div><h3>${r}</h3><strong>${c}</strong>${d?`<p>${d}</p>`:''}</div></li>`).join('');
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').textContent='This is a preview, so nothing was sent. On your live site this form will deliver messages to your inbox.'});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;location.href='mailto:singhgurpartap915@gmail.com?subject='+encodeURIComponent('Hello from '+v('nm'))+'&body='+encodeURIComponent(v('msg')+'\n\n'+v('nm')+' ('+v('em')+')');document.getElementById('sent').textContent='Your email app should open with the message ready to send.'});
 }
 </script>
 </body>
