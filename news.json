@@ -1,1 +1,225 @@
-{"updated":null,"kev":[],"nvd":[],"advisories":[]}
+{
+ "updated": "2026-12-14T02:55:14Z",
+ "kev": [
+  {
+   "id": "CVE-2026-140097",
+   "title": "Vite Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "date": "2026-12-11",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-147577",
+   "title": "Fortinet FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "date": "2026-12-10",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-136858",
+   "title": "JetBrains TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date": "2026-12-10",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-105519",
+   "title": "Microsoft Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "date": "2026-12-10",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-0342",
+   "title": "Palo Alto Networks PAN-OS",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "date": "2026-12-10",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-52910",
+   "title": "Linux Kernel",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "date": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-23871",
+   "title": "Meta Platforms WhatsApp",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "date": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-145717",
+   "title": "F5 BIG-IP APM",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "date": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-144435",
+   "title": "F5 AI Guardrails and Red Team",
+   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "date": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-142748",
+   "title": "Microsoft .NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "date": "2026-12-09",
+   "ransomware": true
+  },
+  {
+   "id": "CVE-2026-131530",
+   "title": "Cisco Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "date": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-145693",
+   "title": "Microsoft Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "date": "2026-12-07",
+   "ransomware": false
+  }
+ ],
+ "nvd": [
+  {
+   "id": "CVE-2026-151154",
+   "date": "2026-12-14",
+   "score": 9.8,
+   "desc": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers"
+  },
+  {
+   "id": "CVE-2026-150454",
+   "date": "2026-12-13",
+   "score": 10.0,
+   "desc": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads"
+  },
+  {
+   "id": "CVE-2026-150458",
+   "date": "2026-12-13",
+   "score": 10.0,
+   "desc": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. I"
+  },
+  {
+   "id": "CVE-2026-150737",
+   "date": "2026-12-13",
+   "score": 9.9,
+   "desc": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It"
+  },
+  {
+   "id": "CVE-2026-151073",
+   "date": "2026-12-13",
+   "score": 9.8,
+   "desc": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_n"
+  },
+  {
+   "id": "CVE-2026-150724",
+   "date": "2026-12-13",
+   "score": 9.1,
+   "desc": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command inje"
+  },
+  {
+   "id": "CVE-2026-151066",
+   "date": "2026-12-13",
+   "score": 9.1,
+   "desc": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp. Unauthenticated attackers ca"
+  },
+  {
+   "id": "CVE-2026-150421",
+   "date": "2026-12-12",
+   "score": 10.0,
+   "desc": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication."
+  },
+  {
+   "id": "CVE-2026-150683",
+   "date": "2026-12-12",
+   "score": 9.9,
+   "desc": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attacke"
+  },
+  {
+   "id": "CVE-2026-150684",
+   "date": "2026-12-12",
+   "score": 9.9,
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their tr"
+  },
+  {
+   "id": "CVE-2026-130877",
+   "date": "2026-12-12",
+   "score": 9.9,
+   "desc": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send "
+  },
+  {
+   "id": "CVE-2025-8387",
+   "date": "2026-12-12",
+   "score": 9.8,
+   "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for"
+  }
+ ],
+ "advisories": [
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "date": ""
+  },
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "date": ""
+  },
+  {
+   "title": "Systerel S2OPC",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+   "date": ""
+  },
+  {
+   "title": "Sunhillo Sureline",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+   "date": ""
+  },
+  {
+   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+   "date": ""
+  },
+  {
+   "title": "Dynon SkyView HDX EFIS",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+   "date": ""
+  },
+  {
+   "title": "Sungrow Logger1000A",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+   "date": ""
+  },
+  {
+   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+   "date": ""
+  },
+  {
+   "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+   "date": ""
+  },
+  {
+   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+   "date": ""
+  },
+  {
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "date": ""
+  },
+  {
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "date": ""
+  }
+ ]
+}
