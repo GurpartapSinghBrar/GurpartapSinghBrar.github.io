@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gurpartap Singh Brar</title>
-<meta name="claude:search" content="A single-page personal portfolio for an IT managed services leader, with a portrait photo in the hero, key figures, current work on AI agents and automation, an about section with skills and certifications, a career timeline and a contact section. Bold condensed headings on white with a vermilion accent, and a dark night version. Like a resume or CV website.">
+<meta name="claude:search" content="A single-page personal portfolio for an IT managed services leader, with a portrait photo in the hero, key figures, current work on AI agents and automation, an about section with skills and certifications, a security news section with recent CISA known exploited vulnerabilities, new critical CVEs from NVD and CISA advisories, a career timeline and a contact section. Bold condensed headings on white with a vermilion accent, and a dark night version. Like a resume or CV website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
 <style>
@@ -66,13 +66,25 @@ label{display:grid;gap:6px;font-weight:500;font-size:15px}
 input,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--bg) 30%,transparent);background:color-mix(in srgb,var(--bg) 8%,transparent);color:var(--bg);min-height:48px}
 textarea{min-height:130px;resize:vertical}
 #sent{margin:0;font-size:15px;min-height:1.4em}
+.lede{color:var(--mute);max-width:46em;margin:-12px 0 28px}
+.feeds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.feed{border-top:4px solid var(--ink);padding-top:16px}
+.feed:first-child{border-color:var(--acc)}
+.src{font-size:14px;color:var(--mute);margin:6px 0 10px}
+.feed ul{list-style:none;margin:0;padding:0}
+.feed li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:3px}
+.feed li a{font-weight:600;text-decoration:none}.feed li a:hover{text-decoration:underline}
+.feed small{font-size:13px;color:var(--mute)}
+.feed .d{font-size:14px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;background:var(--acc);color:#fff;margin-left:6px;vertical-align:1px}
+.empty{color:var(--mute)}
 footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:820px){.hero,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1;aspect-ratio:1/1;max-width:420px;justify-self:start}.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Gurpartap Singh Brar</b><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<nav><div class="wrap"><b>Gurpartap Singh Brar</b><ul><li><a href="#work">Work</a></li><li><a href="#news">Security news</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 
 <header class="band"><div class="wrap hero">
 <div>
@@ -90,7 +102,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="work" id="projects"></div>
 </div></section>
 
-<section class="band" id="about"><div class="wrap about">
+<section class="band" id="news"><div class="wrap">
+<h2>Security news</h2>
+<p class="lede">Vulnerabilities worth patching now, pulled automatically from CISA and the NIST National Vulnerability Database every six hours. <span id="upd"></span></p>
+<div class="feeds">
+<div class="feed"><h3>Actively exploited</h3><p class="src">From the <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities catalog</a></p><ul id="kev"><li class="empty">Loading…</li></ul></div>
+<div class="feed"><h3>New critical CVEs</h3><p class="src">Rated critical (CVSS 9.0 or higher) in the last 7 days, from <a href="https://nvd.nist.gov/">NVD</a></p><ul id="nvd"><li class="empty">Loading…</li></ul></div>
+<div class="feed"><h3>CISA advisories</h3><p class="src">Latest from <a href="https://www.cisa.gov/news-events/cybersecurity-advisories">CISA cybersecurity advisories</a></p><ul id="adv"><li class="empty">Loading…</li></ul></div>
+</div>
+</div></section>
+
+<section class="band soft" id="about"><div class="wrap about">
 <div>
 <h2>About me</h2>
 <p>I'm an IT professional based in Edmonton, Alberta, with a background in managed services, technical support, systems administration and team leadership. I work by the Golden Circle: start with why, then how, then what.</p>
@@ -101,7 +123,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div><h3 style="margin-bottom:18px">Skills and tools</h3><div class="chips" id="skills"></div><h3 style="margin-bottom:14px">Certifications</h3><ul class="certs" id="certs"></ul></div>
 </div></section>
 
-<section class="band soft" id="experience"><div class="wrap">
+<section class="band" id="experience"><div class="wrap">
 <h2>Career</h2>
 <ol class="tl" id="tl"></ol>
 </div></section>
@@ -153,6 +175,16 @@ const T=[
 ['Feb 2022 to Mar 2024','Receiving and Freight Associate','The Home Depot Canada, Langley','Receiving, vendor returns and online order flow.']
 ];
 document.getElementById('tl').innerHTML=T.map(([y,r,c,d])=>`<li><time>${y}</time><div><h3>${r}</h3><strong>${c}</strong>${d?`<p>${d}</p>`:''}</div></li>`).join('');
+const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const dt=d=>{if(!d)return'';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'})};
+const nv=id=>'https://nvd.nist.gov/vuln/detail/'+encodeURIComponent(id);
+const fill=(id,arr,fn)=>{document.getElementById(id).innerHTML=arr&&arr.length?arr.slice(0,8).map(fn).join(''):'<li class="empty">Nothing new right now.</li>'};
+fetch('news.json',{cache:'no-cache'}).then(r=>r.json()).then(n=>{
+fill('kev',n.kev,x=>`<li><a href="${nv(x.id)}">${E(x.id)}</a>${x.ransomware?'<span class="pill">Ransomware</span>':''}<span>${E(x.title)}</span><span class="d">${E(x.name)}</span><small>Added ${E(dt(x.date))}</small></li>`);
+fill('nvd',n.nvd,x=>`<li><a href="${nv(x.id)}">${E(x.id)}</a>${x.score?`<span class="pill">${E(x.score)}</span>`:''}<span class="d">${E(x.desc)}</span><small>Published ${E(dt(x.date))}</small></li>`);
+fill('adv',n.advisories,x=>`<li><a href="${/^https:\/\//.test(x.link)?E(x.link):'#news'}">${E(x.title)}</a><small>${E(dt(x.date))}</small></li>`);
+if(n.updated)document.getElementById('upd').textContent='Last updated '+new Date(n.updated).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'})+'.';
+}).catch(()=>{for(const id of['kev','nvd','adv'])document.getElementById(id).innerHTML='<li class="empty">Feed unavailable right now.</li>'});
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;location.href='mailto:brargurpartap@icloud.com?subject='+encodeURIComponent('Hello from '+v('nm'))+'&body='+encodeURIComponent(v('msg')+'\n\n'+v('nm')+' ('+v('em')+')');document.getElementById('sent').textContent='Your email app should open with the message ready to send.'});
 }
 </script>
