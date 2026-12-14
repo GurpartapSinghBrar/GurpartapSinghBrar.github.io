@@ -160,7 +160,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></section>
 
 <section class="band" id="experience"><div class="wrap">
-<div class="nh"><h2>Career</h2><canvas id="tiers" class="c3 wide" role="img" aria-label="Three stacked 3D layers labelled Tier 1, Tier 2 and Tier 3, linked by moving data"></canvas></div>
+<div class="nh"><h2>Career</h2><canvas id="tiers" class="c3 wide" role="img" aria-label="A 3D staircase of career steps from User Support Technician to Pod Leader, with a marker climbing to the top"></canvas></div>
 <ol class="tl" id="tl"></ol>
 </div></section>
 
@@ -255,18 +255,22 @@ prof.forEach(([x,y])=>line([[x,y,-.18],[x,y,.18]],`rgba(${ink},.3)`,1));
 line(ext(prof,.18),'#ff4a1c',2.5);
 line(ext(lock,.05),'#ff4a1c',3);line(ext(body,.05),'#ff4a1c',3);
 const k=pj([0,-.1,.05]);c.fillStyle='#ff4a1c';c.beginPath();c.arc(k[0],k[1],Rr*.06,0,7);c.fill()})}
-// support tiers
-{const cv=document.getElementById('tiers');
-stage(cv,(c,W,H,t)=>{c.clearRect(0,0,W,H);const yw=.65+Math.sin(t/3000)*.25,cy=Math.cos(yw),sy=Math.sin(yw),cp=Math.cos(.55),sp=Math.sin(.55),Rr=Math.min(W*.36,H*.4),ox=W*.42,oy=H*.52;
-const pj=p=>{const q=R3(p,cy,sy,cp,sp),s=4/(4-q[2]);return[ox+q[0]*Rr*s,oy-q[1]*Rr*s,q[2]]};
-const ink=inkOf(document.body),cols=['#ff4a1c','#ff7a52','#ffb199'];
-const lv=[0,1,2].map(i=>-.55+i*.55+Math.sin(t/700+i)*.04);
-const F=[[[0,1,2,3],[0,1,0]],[[4,5,6,7],[0,-1,0]],[[0,1,5,4],[0,0,-1]],[[2,3,7,6],[0,0,1]],[[1,2,6,5],[1,0,0]],[[0,3,7,4],[-1,0,0]]];
-for(let i=0;i<3;i++){const y=lv[i],w=.75-i*.12,h=.13,V=[[-w,y+h,-w],[w,y+h,-w],[w,y+h,w],[-w,y+h,w],[-w,y,-w],[w,y,-w],[w,y,w],[-w,y,w]].map(pj);
-F.map(([ix,n])=>[ix,R3(n,cy,sy,cp,sp)[2],n]).filter(f=>f[1]>0).forEach(([ix,nz,n])=>{c.fillStyle=cols[i];c.globalAlpha=n[1]?1:.72;c.beginPath();ix.forEach((j,k)=>{k?c.lineTo(V[j][0],V[j][1]):c.moveTo(V[j][0],V[j][1])});c.closePath();c.fill();c.globalAlpha=1;c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1;c.stroke()});
-const L=pj([w,y+h/2,w]);c.fillStyle=`rgb(${ink})`;c.font='600 13px "Instrument Sans",sans-serif';c.fillText('Tier '+(i+1),Math.min(W-48,L[0]+10),L[1]+4)}
-const ph=(t/1500)%1,yy=lv[0]+h0(lv,ph),p=pj([0,yy,0]);c.fillStyle='#fff';c.beginPath();c.arc(p[0],p[1],3,0,7);c.fill()});
-function h0(lv,ph){return(lv[2]-lv[0]+.13)*ph}}
+// career staircase
+{const cv=document.getElementById('tiers'),L=['Support','Technician','SysAdmin','Team Lead','Pod Leader'];
+stage(cv,(c,W,H,t)=>{c.clearRect(0,0,W,H);const yw=-.45+Math.sin(t/3500)*.12,cy=Math.cos(yw),sy=Math.sin(yw),cp=Math.cos(.42),sp=Math.sin(.42),Rr=Math.min(W*.36,H*.38),ox=W*.44,oy=H*.56;
+const pj=p=>{const q=R3(p,cy,sy,cp,sp),s=5/(5-q[2]);return[ox+q[0]*Rr*s,oy-q[1]*Rr*s,q[2]]};
+const ink=inkOf(document.body),n=5,d=.4,hs=.3,w=.35;
+const F=[[[0,1,2,3],[0,1,0]],[[0,1,5,4],[0,0,-1]],[[2,3,7,6],[0,0,1]],[[1,2,6,5],[1,0,0]],[[0,3,7,4],[-1,0,0]]];
+const top=[];
+for(let i=0;i<n;i++){const x0=-1+i*d,x1=x0+d,y1=(i+1)*hs-.75,y0=-.75,V=[[x0,y1,-w],[x1,y1,-w],[x1,y1,w],[x0,y1,w],[x0,y0,-w],[x1,y0,-w],[x1,y0,w],[x0,y0,w]].map(pj);top.push([(x0+x1)/2,y1]);
+const last=i==n-1,col=last?[255,74,28]:[255,138+i*18,102+i*24];
+F.map(([ix,nn])=>[ix,R3(nn,cy,sy,cp,sp)[2],nn]).filter(f=>f[1]>0).forEach(([ix,nz,nn])=>{const k=nn[1]?1:.62+.25*nz;c.fillStyle=`rgb(${col.map(v=>Math.round(v*k)).join(',')})`;c.beginPath();ix.forEach((j,m)=>{m?c.lineTo(V[j][0],V[j][1]):c.moveTo(V[j][0],V[j][1])});c.closePath();c.fill();c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1;c.stroke()})}
+c.font='600 12px "Instrument Sans",sans-serif';c.fillStyle=`rgb(${ink})`;
+{const p=pj([top[0][0],top[0][1],w]);c.textAlign='right';c.fillText(L[0],p[0]-6,p[1]-8);c.textAlign='start'}
+const ph=(t%6000)/6000,pos=Math.min(n-1,ph*1.25*(n-1)),i0=Math.floor(pos),f=pos-i0,a=top[i0],b=top[Math.min(n-1,i0+1)],hop=Math.sin(Math.PI*f)*.18;
+const m=pj([a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f+hop+.08,0]);c.fillStyle='#fff';c.strokeStyle='#ff4a1c';c.lineWidth=2.5;c.beginPath();c.arc(m[0],m[1],5,0,7);c.fill();c.stroke();
+const fp=pj([top[n-1][0],top[n-1][1],0]);c.strokeStyle=`rgb(${ink})`;c.lineWidth=2;c.beginPath();c.moveTo(fp[0],fp[1]);c.lineTo(fp[0],fp[1]-28);c.stroke();
+const wv=Math.sin(t/300)*2;c.fillStyle='#ff4a1c';c.beginPath();c.moveTo(fp[0],fp[1]-28);c.lineTo(fp[0]+16,fp[1]-23+wv);c.lineTo(fp[0],fp[1]-17);c.fill();c.fillStyle=`rgb(${ink})`;c.fillText(L[n-1],fp[0]+22,fp[1]-18)})}
 // project card graphics
 {const rr=(c,x,y,w,h,r)=>{c.beginPath();c.roundRect?c.roundRect(x,y,w,h,r):c.rect(x,y,w,h)};
 const ease=x=>x<.5?2*x*x:1-((-2*x+2)**2)/2;
