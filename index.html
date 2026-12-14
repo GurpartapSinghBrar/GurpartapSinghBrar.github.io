@@ -186,9 +186,7 @@ const T=[
 ['Jun to Nov 2026','Help Desk Team Lead','MSP Corp, Edmonton','Led about 20 Tier 1 technicians across the Prairies and overseas and raised inbound reachability above 92%. Started the ConnectWise dispatch AI agent, with hands-on Azure, Power Apps, MCP and Linux work.'],
 ['May 2025 to Jun 2026','System Administrator','MSP Corp, Edmonton','About a year administering systems for managed services clients, the step between technician and team lead.'],
 ['Mar 2024 to May 2025','IT Systems Technician','MSP Corp','Maintained infrastructure for clients across industries: Microsoft 365 and Intune, servers and VMs, network gear, onboarding and quarterly client reviews.'],
-['Jun 2023 to Mar 2024','User Support Technician','Cloud9 Solutions, Langley','Tier 1 support for managed clients, remote support via ScreenConnect, VPN and firewall setups, and technical documentation in IT Glue and Autotask.'],
-['Aug 2022 to Jan 2023','Mathematics Tutor','Elite Academy of Mathematics','Taught calculus, computational and discrete mathematics, and business communication.'],
-['Feb 2022 to Mar 2024','Receiving and Freight Associate','The Home Depot Canada, Langley','Receiving, vendor returns and online order flow.']
+['Jun 2023 to Mar 2024','User Support Technician','Cloud9 Solutions, Langley','Tier 1 support for managed clients, remote support via ScreenConnect, VPN and firewall setups, and technical documentation in IT Glue and Autotask.']
 ];
 document.getElementById('tl').innerHTML=T.map(([y,r,c,d])=>`<li><time>${y}</time><div><h3>${r}</h3><strong>${c}</strong>${d?`<p>${d}</p>`:''}</div></li>`).join('');
 const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
