@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gurpartap portfolio</title>
+<meta name="claude:search" content="A single-page personal portfolio for an IT managed services leader, with a portrait photo in the hero, key figures, current work on AI agents and automation, an about section with skills and certifications, a career timeline and a contact section. Bold condensed headings on white with a vermilion accent, and a dark night version. Like a resume or CV website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f4efec);--mute:light-dark(#5b5552,#b4aaa5);--acc:light-dark(#ff4a1c,#ff6a40);--soft:light-dark(#fff1ec,#22150f);--line:light-dark(#e7e1de,#2e231e);--card:light-dark(#ffffff,#1a1310)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(44px,7vw,84px)}h2{font-size:clamp(34px,4.5vw,52px);margin-bottom:28px}h3{font-size:26px}
+a{color:inherit}img,svg{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Sofia Sans Condensed",sans-serif;font-size:26px;text-decoration:none}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:inline-block;padding:10px 12px;text-decoration:none;font-weight:500;border-radius:8px}
+nav ul a:hover,nav ul a:focus-visible{background:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:34em}
+.role{color:var(--acc);font-weight:600;font-size:19px;margin:14px 0 6px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);background:none;color:var(--ink);font-size:16px;cursor:pointer;font-family:inherit}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.art{background:var(--acc);border-radius:28px;aspect-ratio:4/5;overflow:hidden;max-height:82vh;justify-self:center;width:100%;max-width:520px;padding:14px 14px 0}
+.art img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;border-radius:18px 18px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}.stats div{display:grid}.stats b{font-family:"Sofia Sans Condensed",sans-serif;font-size:40px;line-height:1;color:var(--acc)}.stats span{font-size:14px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.chips span{padding:8px 14px;border-radius:999px;background:var(--soft);font-size:15px;font-weight:500}
+.certs{margin:0;padding-left:20px;color:var(--mute)}.certs li{margin-bottom:6px}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .th{aspect-ratio:16/10;display:block}
+.card div{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card p{margin:0;color:var(--mute)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--soft)}
+.soft{background:var(--soft)}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.about p{max-width:38em;margin-top:0}
+.skills{display:grid;gap:14px}
+.sk{display:grid;gap:6px}
+.sk b{display:flex;justify-content:space-between;font-weight:600;font-size:16px}
+.bar{height:10px;border-radius:99px;background:var(--line)}.bar i{display:block;height:100%;border-radius:99px;background:var(--acc)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:140px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+.tl time{font-weight:600;color:var(--acc)}
+.tl p{margin:6px 0 0;color:var(--mute)}
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.contact p{opacity:.8;max-width:30em}
+.links{display:flex;flex-direction:column;gap:6px;margin-top:20px}
+.links a{font-size:19px;font-weight:600;text-decoration-color:var(--acc);text-underline-offset:5px;padding:6px 0}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--bg) 30%,transparent);background:color-mix(in srgb,var(--bg) 8%,transparent);color:var(--bg);min-height:48px}
+textarea{min-height:130px;resize:vertical}
+#sent{margin:0;font-size:15px;min-height:1.4em}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){.hero,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1;aspect-ratio:1/1;max-width:420px;justify-self:start}.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Gurpartap Singh Brar</b><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="band"><div class="wrap hero">
+<div>
+<h1>Hi, I'm Gurpartap.</h1>
+<div class="role">Managed Services Pod Leader, Alberta at MSP Corp</div>
+<p>I lead Tier 1, 2 and 3 technical teams serving about 200 clients across Alberta. I grew from junior technician to leader, so I bring hands-on technical depth along with a focus on people, KPIs and service that makes a real difference to businesses.</p>
+<div class="btns"><a class="btn main" href="#work">What I'm building</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="stats" id="stats"></div>
+</div>
+<div class="art"><img src="photo.jpg" alt="Portrait of Gurpartap Singh Brar in a navy double-breasted suit" width="800" height="1000"></div>
+</div></header>
+
+<section class="band soft" id="work"><div class="wrap">
+<h2>What I'm building</h2>
+<div class="work" id="projects"></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+<div>
+<h2>About me</h2>
+<p>I'm an IT professional based in Edmonton, Alberta, with a background in managed services, technical support, systems administration and team leadership. I work by the Golden Circle: start with why, then how, then what.</p>
+<p><strong>Why:</strong> technology is ultimately about people. I want to create exceptional client experiences, empower teams and build trust. <strong>How:</strong> people-focused leadership, collaboration, accountability and continuous improvement, measured through KPIs and SLAs. <strong>What:</strong> a career that runs from junior technician to Tier 2 support, systems administrator, team lead and now pod leader.</p>
+<p>Successful managed services isn't just about resolving tickets. It's about the why behind every interaction, how we deliver value, and the impact we create.</p>
+<p><strong>Education:</strong> Computer Systems Technician, St. Lawrence College (2022 to 2023).<br><strong>Languages:</strong> Punjabi (native), English and Hindi (full professional).</p>
+</div>
+<div><h3 style="margin-bottom:18px">Skills and tools</h3><div class="chips" id="skills"></div><h3 style="margin-bottom:14px">Certifications</h3><ul class="certs" id="certs"></ul></div>
+</div></section>
+
+<section class="band soft" id="experience"><div class="wrap">
+<h2>Career</h2>
+<ol class="tl" id="tl"></ol>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+<div>
+<h2>Let's work together</h2>
+<p>Reach out about managed services, IT leadership, or AI and automation for service desks.</p>
+<div class="links">
+<a href="mailto:singhgurpartap915@gmail.com">singhgurpartap915@gmail.com</a>
+<a href="https://www.linkedin.com/in/gurpartap-singh-brar-a3143824a/">LinkedIn profile</a>
+<span style="opacity:.8">Edmonton, Alberta, Canada</span>
+</div>
+</div>
+<form id="f">
+<label for="nm">Name<input id="nm" name="nm" required autocomplete="name"></label>
+<label for="em">Email<input id="em" name="em" type="email" required autocomplete="email"></label>
+<label for="msg">Message<textarea id="msg" name="msg" required></textarea></label>
+<button class="btn main" type="submit">Send message</button>
+<p id="sent" aria-live="polite"></p>
+</form>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Gurpartap Singh Brar</span><a href="#top" onclick="scrollTo(0,0);return false">Back to top</a></div></footer>
+
+<script>
+{
+const P=[
+{t:'ConnectWise dispatch AI agent',d:'An AI agent that helps dispatch service tickets, which I\'m building and testing against our live ConnectWise support boards.',g:['AI agents','ConnectWise','Azure'],c:['#ff4a1c','#ffd9cc']},
+{t:'MCP server development',d:'Building Model Context Protocol servers so AI assistants can work with the tools a managed services team uses every day.',g:['MCP','Linux','Azure'],c:['#1d2433','#ff6a40']},
+{t:'Raising help desk reachability',d:'As Help Desk Team Lead for about 20 Tier 1 technicians across the Prairies and overseas, I raised inbound reachability above 92%.',g:['KPIs','Team leadership','Power Apps'],c:['#3f9a5e','#f4efec']}
+];
+const th=(c,i)=>`<svg class="th" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="${c[0]}"/>${i==0?`<circle cx="230" cy="70" r="90" fill="${c[1]}" opacity=".5"/><rect x="40" y="50" width="150" height="110" rx="10" fill="#fff"/><rect x="56" y="68" width="70" height="10" rx="5" fill="${c[0]}"/><rect x="56" y="90" width="110" height="6" rx="3" fill="#ddd"/><rect x="56" y="104" width="90" height="6" rx="3" fill="#ddd"/>`:i==1?`<rect x="110" y="20" width="100" height="180" rx="16" fill="#e6e8ee"/><rect x="118" y="34" width="84" height="150" rx="6" fill="${c[1]}"/><rect x="128" y="50" width="50" height="8" rx="4" fill="#fff"/><rect x="128" y="140" width="64" height="30" rx="8" fill="#fff" opacity=".85"/>`:`<path d="M0 200 L90 90 L160 160 L230 70 L320 200Z" fill="${c[1]}" opacity=".9"/><path d="M0 200 L90 90 L110 115 L50 200Z" fill="#fff" opacity=".35"/><circle cx="260" cy="50" r="22" fill="#fff4b8"/>`}</svg>`;
+document.getElementById('projects').innerHTML=P.map((p,i)=>`<article class="card">${th(p.c,i)}<div><h3>${p.t}</h3><p>${p.d}</p><div class="tags">${p.g.map(x=>`<span>${x}</span>`).join('')}</div></div></article>`).join('');
+const S=['Managed services','Team leadership','SLAs and KPIs','Microsoft Entra ID','Microsoft 365 and Intune','Power Automate','Power Apps','Azure','Model Context Protocol (MCP)','ConnectWise PSA','Datto RMM','IT Glue','Autotask','VMware and Hyper-V','Linux','Meraki, Cisco, UniFi, Aruba','Fortinet and Palo Alto VPN'];
+document.getElementById('skills').innerHTML=S.map(n=>`<span>${n}</span>`).join('');
+const C=['Create an AI agent with Microsoft Foundry','AI Agent development in Azure','Claude 101','ConnectWise PSA Help Desk Technician','Becoming a Great Conversationalist'];
+document.getElementById('certs').innerHTML=C.map(n=>`<li>${n}</li>`).join('');
+const K=[['~200','clients across Alberta'],['3','support tiers led'],['92%+','inbound reachability'],['~20','technicians led as team lead']];
+document.getElementById('stats').innerHTML=K.map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+const T=[
+['Nov 2026 to now','Managed Services Pod Leader, Alberta','MSP Corp, Edmonton','Lead Tier 1, 2 and 3 teams and oversee managed services delivery for about 200 clients. Own SLAs, KPIs, escalations, backlog, client relationships and continuous improvement.'],
+['Jun to Nov 2026','Help Desk Team Lead','MSP Corp, Edmonton','Led about 20 Tier 1 technicians across the Prairies and overseas and raised inbound reachability above 92%. Started the ConnectWise dispatch AI agent, with hands-on Azure, Power Apps, MCP and Linux work.'],
+['May 2025 to Jun 2026','System Administrator','MSP Corp, Edmonton','About a year administering systems for managed services clients, the step between technician and team lead.'],
+['Mar 2024 to May 2025','IT Systems Technician','MSP Corp','Maintained infrastructure for clients across industries: Microsoft 365 and Intune, servers and VMs, network gear, onboarding and quarterly client reviews.'],
+['Jun 2023 to Mar 2024','User Support Technician','Cloud9 Solutions, Langley','Tier 1 support for managed clients, remote support via ScreenConnect, VPN and firewall setups, and technical documentation in IT Glue and Autotask.'],
+['Aug 2022 to Jan 2023','Mathematics Tutor','Elite Academy of Mathematics','Taught calculus, computational and discrete mathematics, and business communication.'],
+['Feb 2022 to Mar 2024','Receiving and Freight Associate','The Home Depot Canada, Langley','Receiving, vendor returns and online order flow.']
+];
+document.getElementById('tl').innerHTML=T.map(([y,r,c,d])=>`<li><time>${y}</time><div><h3>${r}</h3><strong>${c}</strong>${d?`<p>${d}</p>`:''}</div></li>`).join('');
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').textContent='This is a preview, so nothing was sent. On your live site this form will deliver messages to your inbox.'});
+}
+</script>
+</body>
+</html>
