@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T02:55:14Z",
+ "updated": "2026-12-14T02:56:41Z",
  "kev": [
   {
    "id": "CVE-2026-140097",
-   "title": "Vite Vite",
+   "title": "Vite",
    "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
    "date": "2026-12-11",
    "ransomware": false
@@ -164,62 +164,62 @@
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "date": ""
+   "date": "2026-12-11"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "Systerel S2OPC",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "Sunhillo Sureline",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "Dynon SkyView HDX EFIS",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "Sungrow Logger1000A",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-   "date": ""
+   "date": "2026-12-10"
   },
   {
    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "date": ""
+   "date": "2026-12-09"
   },
   {
    "title": "Schneider Electric Oracle Java SE and OpenJDK",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "date": ""
+   "date": "2026-12-08"
   }
  ]
 }
