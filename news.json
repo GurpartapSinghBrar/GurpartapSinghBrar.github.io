@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:56:41Z",
+ "updated": "2026-12-15T01:47:37Z",
  "kev": [
   {
    "id": "CVE-2026-140097",
@@ -88,79 +88,84 @@
  ],
  "nvd": [
   {
-   "id": "CVE-2026-151154",
+   "id": "CVE-2026-150795",
+   "date": "2026-12-14",
+   "score": 10.0,
+   "desc": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack "
+  },
+  {
+   "id": "CVE-2026-151104",
+   "date": "2026-12-14",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. "
+  },
+  {
+   "id": "CVE-2026-151105",
+   "date": "2026-12-14",
+   "score": 10.0,
+   "desc": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The atta"
+  },
+  {
+   "id": "CVE-2026-151116",
+   "date": "2026-12-14",
+   "score": 10.0,
+   "desc": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possibl"
+  },
+  {
+   "id": "CVE-2026-151156",
+   "date": "2026-12-14",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Ruijie ReyeeOS 2.248. Impacted is an unknown function of the component Easydisc SON EasyDiscovery Discovery Daemon. Such manipulation of the argument networkId leads to os co"
+  },
+  {
+   "id": "CVE-2026-151302",
+   "date": "2026-12-14",
+   "score": 10.0,
+   "desc": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be "
+  },
+  {
+   "id": "CVE-2026-150804",
+   "date": "2026-12-14",
+   "score": 9.9,
+   "desc": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO of the file src/state-io.cts of the component gsd-mcp-server. The manipulation of the argument path results i"
+  },
+  {
+   "id": "CVE-2026-151115",
+   "date": "2026-12-14",
+   "score": 9.9,
+   "desc": "A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_save of the file setup.cgi. Performing a manipulation of the argument savetopath/outlog_Display results in file inclusion. It is po"
+  },
+  {
+   "id": "CVE-2026-151681",
+   "date": "2026-12-14",
+   "score": 9.9,
+   "desc": "Source review identified potential unauthorized operator installation in Automation Portal Operator. A tenant-created portal resource can cause a Subscription in openshift-operators or a cluster-scoped ClusterExtension t"
+  },
+  {
+   "id": "CVE-2026-151883",
    "date": "2026-12-14",
    "score": 9.8,
-   "desc": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers"
+   "desc": "BaaRai ARTEX before 0.7.2 contains a time-of-check time-of-use race condition in the workspace file API that allows untrusted agents to reach denied platform-internal directories by swapping a file for a symlink after th"
   },
   {
-   "id": "CVE-2026-150454",
-   "date": "2026-12-13",
-   "score": 10.0,
-   "desc": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads"
-  },
-  {
-   "id": "CVE-2026-150458",
-   "date": "2026-12-13",
-   "score": 10.0,
-   "desc": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. I"
-  },
-  {
-   "id": "CVE-2026-150737",
-   "date": "2026-12-13",
-   "score": 9.9,
-   "desc": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It"
-  },
-  {
-   "id": "CVE-2026-151073",
-   "date": "2026-12-13",
+   "id": "CVE-2026-151906",
+   "date": "2026-12-14",
    "score": 9.8,
-   "desc": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_n"
+   "desc": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request bodies to a fixed canonical origin, allowing attackers to exfiltrate them via URL authority substitution or redirects. Attackers "
   },
   {
-   "id": "CVE-2026-150724",
-   "date": "2026-12-13",
-   "score": 9.1,
-   "desc": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command inje"
-  },
-  {
-   "id": "CVE-2026-151066",
-   "date": "2026-12-13",
-   "score": 9.1,
-   "desc": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp. Unauthenticated attackers ca"
-  },
-  {
-   "id": "CVE-2026-150421",
-   "date": "2026-12-12",
-   "score": 10.0,
-   "desc": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication."
-  },
-  {
-   "id": "CVE-2026-150683",
-   "date": "2026-12-12",
-   "score": 9.9,
-   "desc": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attacke"
-  },
-  {
-   "id": "CVE-2026-150684",
-   "date": "2026-12-12",
-   "score": 9.9,
-   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their tr"
-  },
-  {
-   "id": "CVE-2026-130877",
-   "date": "2026-12-12",
-   "score": 9.9,
-   "desc": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send "
-  },
-  {
-   "id": "CVE-2025-8387",
-   "date": "2026-12-12",
+   "id": "CVE-2026-151915",
+   "date": "2026-12-14",
    "score": 9.8,
-   "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for"
+   "desc": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, wsMkdir, and wsUpload in server/workspace.go that allows agents to write files outside the workspace. Attackers can plant a symlink "
   }
  ],
  "advisories": [
+  {
+   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises\u2019 Cybersecurity Capabilities",
+   "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+   "date": "2026-12-14"
+  },
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -215,11 +220,6 @@
    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
    "date": "2026-12-09"
-  },
-  {
-   "title": "Schneider Electric Oracle Java SE and OpenJDK",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "date": "2026-12-08"
   }
  ]
 }
