@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T01:47:37Z",
+ "updated": "2026-12-16T02:21:08Z",
  "kev": [
+  {
+   "id": "CVE-2026-142119",
+   "title": "ONLYOFFICE Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "date": "2026-12-15",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-123903",
+   "title": "Broadcom VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "date": "2026-12-15",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-140097",
    "title": "Vite",
@@ -70,156 +84,142 @@
    "name": "Microsoft .NET Framework Code Injection Vulnerability",
    "date": "2026-12-09",
    "ransomware": true
-  },
-  {
-   "id": "CVE-2026-131530",
-   "title": "Cisco Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "date": "2026-12-09",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-145693",
-   "title": "Microsoft Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "date": "2026-12-07",
-   "ransomware": false
   }
  ],
  "nvd": [
   {
-   "id": "CVE-2026-150795",
-   "date": "2026-12-14",
+   "id": "CVE-2026-151571",
+   "date": "2026-12-15",
    "score": 10.0,
-   "desc": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack "
+   "desc": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be in"
   },
   {
-   "id": "CVE-2026-151104",
-   "date": "2026-12-14",
+   "id": "CVE-2026-151621",
+   "date": "2026-12-15",
    "score": 10.0,
-   "desc": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. "
+   "desc": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiat"
   },
   {
-   "id": "CVE-2026-151105",
-   "date": "2026-12-14",
+   "id": "CVE-2026-151622",
+   "date": "2026-12-15",
    "score": 10.0,
-   "desc": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The atta"
+   "desc": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The e"
   },
   {
-   "id": "CVE-2026-151116",
-   "date": "2026-12-14",
+   "id": "CVE-2026-151623",
+   "date": "2026-12-15",
    "score": 10.0,
-   "desc": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possibl"
+   "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remot"
   },
   {
-   "id": "CVE-2026-151156",
-   "date": "2026-12-14",
+   "id": "CVE-2026-152160",
+   "date": "2026-12-15",
    "score": 10.0,
-   "desc": "A security vulnerability has been detected in Ruijie ReyeeOS 2.248. Impacted is an unknown function of the component Easydisc SON EasyDiscovery Discovery Daemon. Such manipulation of the argument networkId leads to os co"
+   "desc": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os comman"
   },
   {
-   "id": "CVE-2026-151302",
-   "date": "2026-12-14",
+   "id": "CVE-2026-152161",
+   "date": "2026-12-15",
    "score": 10.0,
-   "desc": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be "
+   "desc": "A vulnerability was found in Netis NC63 3.0.0.3327. This affects the function tools_set of the file /bin/netis.cgi of the component Ping Traceroute Diagnostic Tool. Performing a manipulation of the argument IpAddr result"
   },
   {
-   "id": "CVE-2026-150804",
-   "date": "2026-12-14",
+   "id": "CVE-2026-152163",
+   "date": "2026-12-15",
+   "score": 10.0,
+   "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os comma"
+  },
+  {
+   "id": "CVE-2026-152164",
+   "date": "2026-12-15",
+   "score": 10.0,
+   "desc": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument "
+  },
+  {
+   "id": "CVE-2026-152979",
+   "date": "2026-12-15",
+   "score": 10.0,
+   "desc": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under "
+  },
+  {
+   "id": "CVE-2026-151616",
+   "date": "2026-12-15",
    "score": 9.9,
-   "desc": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO of the file src/state-io.cts of the component gsd-mcp-server. The manipulation of the argument path results i"
+   "desc": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 lea"
   },
   {
-   "id": "CVE-2026-151115",
-   "date": "2026-12-14",
+   "id": "CVE-2026-152603",
+   "date": "2026-12-15",
    "score": 9.9,
-   "desc": "A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_save of the file setup.cgi. Performing a manipulation of the argument savetopath/outlog_Display results in file inclusion. It is po"
+   "desc": "A vulnerability was detected in D-Link DIR-629 1.03.B01_CN. This issue affects the function pigwidgeoncgi_main of the file /htdocs/webinc/wand.php of the component WAND Protocol Handler. The manipulation of the argument "
   },
   {
-   "id": "CVE-2026-151681",
-   "date": "2026-12-14",
+   "id": "CVE-2026-152697",
+   "date": "2026-12-15",
    "score": 9.9,
-   "desc": "Source review identified potential unauthorized operator installation in Automation Portal Operator. A tenant-created portal resource can cause a Subscription in openshift-operators or a cluster-scoped ClusterExtension t"
-  },
-  {
-   "id": "CVE-2026-151883",
-   "date": "2026-12-14",
-   "score": 9.8,
-   "desc": "BaaRai ARTEX before 0.7.2 contains a time-of-check time-of-use race condition in the workspace file API that allows untrusted agents to reach denied platform-internal directories by swapping a file for a symlink after th"
-  },
-  {
-   "id": "CVE-2026-151906",
-   "date": "2026-12-14",
-   "score": 9.8,
-   "desc": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request bodies to a fixed canonical origin, allowing attackers to exfiltrate them via URL authority substitution or redirects. Attackers "
-  },
-  {
-   "id": "CVE-2026-151915",
-   "date": "2026-12-14",
-   "score": 9.8,
-   "desc": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, wsMkdir, and wsUpload in server/workspace.go that allows agents to write files outside the workspace. Attackers can plant a symlink "
+   "desc": "A privilege escalation flaw was found in the Compliance Operator. A user with permission to create or modify certain Compliance Operator custom resources in a namespace watched by the operator can cause it to perform clu"
   }
  ],
  "advisories": [
   {
-   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises\u2019 Cybersecurity Capabilities",
-   "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-   "date": "2026-12-14"
+   "title": "Siemens Polarion",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "date": "2026-12-15"
   },
   {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "date": "2026-12-11"
+   "title": "Siemens COMOS",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "date": "2026-12-15"
   },
   {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "date": "2026-12-10"
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "date": "2026-12-15"
   },
   {
-   "title": "Systerel S2OPC",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-   "date": "2026-12-10"
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "date": "2026-12-15"
   },
   {
-   "title": "Sunhillo Sureline",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-   "date": "2026-12-10"
+   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+   "date": "2026-12-15"
   },
   {
-   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-   "date": "2026-12-10"
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-15"
   },
   {
-   "title": "Dynon SkyView HDX EFIS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-   "date": "2026-12-10"
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "date": "2026-12-15"
   },
   {
-   "title": "Sungrow Logger1000A",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-   "date": "2026-12-10"
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "date": "2026-12-15"
   },
   {
-   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-   "date": "2026-12-10"
+   "title": "Schneider Electric Google Brotli Decoder",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "date": "2026-12-15"
   },
   {
-   "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-   "date": "2026-12-10"
+   "title": "Siemens SCALANCE LPE9403 and LPE9423",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+   "date": "2026-12-15"
   },
   {
-   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-   "date": "2026-12-10"
+   "title": "Siemens debsbom",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "date": "2026-12-15"
   },
   {
-   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "date": "2026-12-09"
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "date": "2026-12-15"
   }
  ]
 }
