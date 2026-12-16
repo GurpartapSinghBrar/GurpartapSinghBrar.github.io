@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:21:08Z",
+ "updated": "2026-12-16T17:15:45Z",
  "kev": [
   {
    "id": "CVE-2026-142119",
@@ -88,6 +88,54 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-153349",
+   "date": "2026-12-16",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the arg"
+  },
+  {
+   "id": "CVE-2026-153405",
+   "date": "2026-12-16",
+   "score": 10.0,
+   "desc": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remot"
+  },
+  {
+   "id": "CVE-2026-153406",
+   "date": "2026-12-16",
+   "score": 10.0,
+   "desc": "A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPasswordCfg of the file /tmp/loginAuth of the component Page Authentication. The manipulation of t"
+  },
+  {
+   "id": "CVE-2026-125284",
+   "date": "2026-12-16",
+   "score": 9.8,
+   "desc": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.23 via the upload function. This is due to missing executable-extension "
+  },
+  {
+   "id": "CVE-2026-133427",
+   "date": "2026-12-16",
+   "score": 9.8,
+   "desc": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the reque"
+  },
+  {
+   "id": "CVE-2026-121878",
+   "date": "2026-12-16",
+   "score": 9.8,
+   "desc": "A vulnerability has been identified in SICAM FSI Manager (All versions < V1.5.0). Hard-Coded Credentials Authentication Bypass which could allow an unauthenticated remote attacker to execute arbitrary code"
+  },
+  {
+   "id": "CVE-2026-154162",
+   "date": "2026-12-16",
+   "score": 9.8,
+   "desc": "aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one logi"
+  },
+  {
+   "id": "CVE-2026-73689",
+   "date": "2026-12-16",
+   "score": 9.1,
+   "desc": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook re"
+  },
+  {
    "id": "CVE-2026-151571",
    "date": "2026-12-15",
    "score": 10.0,
@@ -110,54 +158,6 @@
    "date": "2026-12-15",
    "score": 10.0,
    "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remot"
-  },
-  {
-   "id": "CVE-2026-152160",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os comman"
-  },
-  {
-   "id": "CVE-2026-152161",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "A vulnerability was found in Netis NC63 3.0.0.3327. This affects the function tools_set of the file /bin/netis.cgi of the component Ping Traceroute Diagnostic Tool. Performing a manipulation of the argument IpAddr result"
-  },
-  {
-   "id": "CVE-2026-152163",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os comma"
-  },
-  {
-   "id": "CVE-2026-152164",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument "
-  },
-  {
-   "id": "CVE-2026-152979",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under "
-  },
-  {
-   "id": "CVE-2026-151616",
-   "date": "2026-12-15",
-   "score": 9.9,
-   "desc": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 lea"
-  },
-  {
-   "id": "CVE-2026-152603",
-   "date": "2026-12-15",
-   "score": 9.9,
-   "desc": "A vulnerability was detected in D-Link DIR-629 1.03.B01_CN. This issue affects the function pigwidgeoncgi_main of the file /htdocs/webinc/wand.php of the component WAND Protocol Handler. The manipulation of the argument "
-  },
-  {
-   "id": "CVE-2026-152697",
-   "date": "2026-12-15",
-   "score": 9.9,
-   "desc": "A privilege escalation flaw was found in the Compliance Operator. A user with permission to create or modify certain Compliance Operator custom resources in a namespace watched by the operator can cause it to perform clu"
   }
  ],
  "advisories": [
