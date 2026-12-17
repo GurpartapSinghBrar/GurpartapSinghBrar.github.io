@@ -1,89 +1,89 @@
 {
- "updated": "2026-12-16T17:15:45Z",
+ "updated": "2026-12-17T00:06:37Z",
  "kev": [
   {
-   "id": "CVE-2026-142119",
-   "title": "ONLYOFFICE Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "date": "2026-12-15",
+   "id": "CVE-2026-86934",
+   "title": "Claris FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-123903",
-   "title": "Broadcom VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "date": "2026-12-15",
+   "id": "CVE-2026-58073",
+   "title": "Veeam Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-140097",
-   "title": "Vite",
-   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "date": "2026-12-11",
+   "id": "CVE-2026-58072",
+   "title": "Veeam Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-147577",
-   "title": "Fortinet FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "date": "2026-12-10",
+   "id": "CVE-2026-41225",
+   "title": "F5 BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-136858",
-   "title": "JetBrains TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "date": "2026-12-10",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-105519",
+   "id": "CVE-2026-145705",
    "title": "Microsoft Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "date": "2026-12-10",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-0342",
-   "title": "Palo Alto Networks PAN-OS",
-   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "date": "2026-12-10",
+   "id": "CVE-2026-142383",
+   "title": "Fortinet FortiWeb",
+   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-52910",
-   "title": "Linux Kernel",
-   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "date": "2026-12-09",
+   "id": "CVE-2026-131524",
+   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-23871",
-   "title": "Meta Platforms WhatsApp",
-   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "date": "2026-12-09",
+   "id": "CVE-2026-120017",
+   "title": "SAP NetWeaver AS ABAP and ABAP Platform",
+   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-145717",
-   "title": "F5 BIG-IP APM",
-   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "date": "2026-12-09",
+   "id": "CVE-2025-54249",
+   "title": "Adobe Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-144435",
-   "title": "F5 AI Guardrails and Red Team",
-   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "date": "2026-12-09",
+   "id": "CVE-2025-46337",
+   "title": "ADOdb",
+   "name": "ADOdb SQL Injection Vulnerability",
+   "date": "2026-12-16",
    "ransomware": false
   },
   {
-   "id": "CVE-2026-142748",
-   "title": "Microsoft .NET Framework",
-   "name": "Microsoft .NET Framework Code Injection Vulnerability",
-   "date": "2026-12-09",
-   "ransomware": true
+   "id": "CVE-2025-4576",
+   "title": "Liferay Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date": "2026-12-16",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2025-4388",
+   "title": "Liferay Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date": "2026-12-16",
+   "ransomware": false
   }
  ],
  "nvd": [
@@ -106,10 +106,22 @@
    "desc": "A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPasswordCfg of the file /tmp/loginAuth of the component Page Authentication. The manipulation of t"
   },
   {
-   "id": "CVE-2026-125284",
+   "id": "CVE-2026-154160",
    "date": "2026-12-16",
-   "score": 9.8,
-   "desc": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.23 via the upload function. This is due to missing executable-extension "
+   "score": 10.0,
+   "desc": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction lea"
+  },
+  {
+   "id": "CVE-2026-154143",
+   "date": "2026-12-16",
+   "score": 9.9,
+   "desc": "A vulnerability has been found in HestiaCP up to 1.10.5. This affects the function is_format_valid of the file func/main.sh of the component Web Domain Proxy. The manipulation of the argument v_proxy_ext leads to os comm"
+  },
+  {
+   "id": "CVE-2026-154632",
+   "date": "2026-12-16",
+   "score": 9.9,
+   "desc": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint"
   },
   {
    "id": "CVE-2026-133427",
@@ -118,16 +130,16 @@
    "desc": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the reque"
   },
   {
-   "id": "CVE-2026-121878",
-   "date": "2026-12-16",
-   "score": 9.8,
-   "desc": "A vulnerability has been identified in SICAM FSI Manager (All versions < V1.5.0). Hard-Coded Credentials Authentication Bypass which could allow an unauthenticated remote attacker to execute arbitrary code"
-  },
-  {
    "id": "CVE-2026-154162",
    "date": "2026-12-16",
    "score": 9.8,
    "desc": "aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one logi"
+  },
+  {
+   "id": "CVE-2026-154140",
+   "date": "2026-12-16",
+   "score": 9.8,
+   "desc": "A security flaw has been discovered in Tenda AC18 15.03.05.05. This affects the function formGetPortStatus of the file /bin/httpd. The manipulation of the argument wan.ipv6.en results in stack-based buffer overflow. It i"
   },
   {
    "id": "CVE-2026-73689",
@@ -136,31 +148,24 @@
    "desc": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook re"
   },
   {
-   "id": "CVE-2026-151571",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be in"
+   "id": "CVE-2026-28706",
+   "date": "2026-12-16",
+   "score": 9.1,
+   "desc": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shar"
   },
   {
    "id": "CVE-2026-151621",
    "date": "2026-12-15",
    "score": 10.0,
    "desc": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiat"
-  },
-  {
-   "id": "CVE-2026-151622",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The e"
-  },
-  {
-   "id": "CVE-2026-151623",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remot"
   }
  ],
  "advisories": [
+  {
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-16"
+  },
   {
    "title": "Siemens Polarion",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
@@ -214,11 +219,6 @@
   {
    "title": "Siemens debsbom",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Siemens Tecnomatix Plant Simulation",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
    "date": "2026-12-15"
   }
  ]
