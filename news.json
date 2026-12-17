@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-17T13:07:56Z",
+ "updated": "2026-12-17T22:06:49Z",
  "kev": [
+  {
+   "id": "CVE-2026-154269",
+   "title": "Drupal Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "date": "2026-12-17",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-151754",
+   "title": "Barracuda Networks Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "date": "2026-12-17",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-133146",
+   "title": "Ping Identity PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "date": "2026-12-17",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-86934",
    "title": "Claris FileMaker Server",
@@ -63,30 +84,51 @@
    "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
    "date": "2026-12-16",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2025-46337",
-   "title": "ADOdb",
-   "name": "ADOdb SQL Injection Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2025-4576",
-   "title": "Liferay Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2025-4388",
-   "title": "Liferay Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
   }
  ],
  "nvd": [
+  {
+   "id": "CVE-2026-154860",
+   "date": "2026-12-17",
+   "score": 10.0,
+   "desc": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The m"
+  },
+  {
+   "id": "CVE-2026-154142",
+   "date": "2026-12-17",
+   "score": 9.9,
+   "desc": "Incorrect Authorization vulnerability in HAVELSAN A.\u015e. Liman MYS allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Liman MYS: from 2.3.5-1136 before 2.3.7."
+  },
+  {
+   "id": "CVE-2026-154719",
+   "date": "2026-12-17",
+   "score": 9.8,
+   "desc": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can "
+  },
+  {
+   "id": "CVE-2026-154822",
+   "date": "2026-12-17",
+   "score": 9.8,
+   "desc": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Att"
+  },
+  {
+   "id": "CVE-2026-154827",
+   "date": "2026-12-17",
+   "score": 9.8,
+   "desc": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply cra"
+  },
+  {
+   "id": "CVE-2022-51036",
+   "date": "2026-12-17",
+   "score": 9.8,
+   "desc": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authent"
+  },
+  {
+   "id": "CVE-2026-137380",
+   "date": "2026-12-17",
+   "score": 9.1,
+   "desc": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor."
+  },
   {
    "id": "CVE-2026-153349",
    "date": "2026-12-16",
@@ -98,24 +140,6 @@
    "date": "2026-12-16",
    "score": 10.0,
    "desc": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remot"
-  },
-  {
-   "id": "CVE-2026-153406",
-   "date": "2026-12-16",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPasswordCfg of the file /tmp/loginAuth of the component Page Authentication. The manipulation of t"
-  },
-  {
-   "id": "CVE-2026-154160",
-   "date": "2026-12-16",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction lea"
-  },
-  {
-   "id": "CVE-2026-154143",
-   "date": "2026-12-16",
-   "score": 9.9,
-   "desc": "A vulnerability has been found in HestiaCP up to 1.10.5. This affects the function is_format_valid of the file func/main.sh of the component Web Domain Proxy. The manipulation of the argument v_proxy_ext leads to os comm"
   },
   {
    "id": "CVE-2026-154632",
@@ -134,92 +158,68 @@
    "date": "2026-12-16",
    "score": 9.8,
    "desc": "aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one logi"
-  },
-  {
-   "id": "CVE-2026-154140",
-   "date": "2026-12-16",
-   "score": 9.8,
-   "desc": "A security flaw has been discovered in Tenda AC18 15.03.05.05. This affects the function formGetPortStatus of the file /bin/httpd. The manipulation of the argument wan.ipv6.en results in stack-based buffer overflow. It i"
-  },
-  {
-   "id": "CVE-2026-73689",
-   "date": "2026-12-16",
-   "score": 9.1,
-   "desc": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook re"
-  },
-  {
-   "id": "CVE-2026-28706",
-   "date": "2026-12-16",
-   "score": 9.1,
-   "desc": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shar"
-  },
-  {
-   "id": "CVE-2026-151621",
-   "date": "2026-12-15",
-   "score": 10.0,
-   "desc": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiat"
   }
  ],
  "advisories": [
   {
-   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-   "date": "2026-12-16"
+   "title": "Inductive Automation Ignition",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "date": "2026-12-17"
   },
   {
-   "title": "Siemens Polarion",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "date": "2026-12-15"
+   "title": "Lantronix Inc. EDS5000",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "date": "2026-12-17"
   },
   {
-   "title": "Siemens COMOS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-   "date": "2026-12-15"
+   "title": "DPS Telecom NetGuardian832-G5",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "date": "2026-12-17"
   },
   {
-   "title": "Siemens WIBU CodeMeter Runtime",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "date": "2026-12-15"
+   "title": "Crebri Technologies ERP",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "date": "2026-12-17"
   },
   {
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "date": "2026-12-15"
+   "title": "Tenda Technology Co. HG15",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "date": "2026-12-17"
   },
   {
-   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-   "date": "2026-12-15"
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-17"
   },
   {
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "date": "2026-12-15"
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "date": "2026-12-17"
   },
   {
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "date": "2026-12-15"
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "date": "2026-12-17"
   },
   {
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "date": "2026-12-15"
+   "title": "OFFIS DCMTK",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "date": "2026-12-17"
   },
   {
-   "title": "Schneider Electric Google Brotli Decoder",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "date": "2026-12-15"
+   "title": "Netis Systems MW5360",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "date": "2026-12-17"
   },
   {
-   "title": "Siemens SCALANCE LPE9403 and LPE9423",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-   "date": "2026-12-15"
+   "title": "Oxford Instruments Imaris Viewer",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "date": "2026-12-17"
   },
   {
-   "title": "Siemens debsbom",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "date": "2026-12-15"
+   "title": "LPD-MAX LPD-503",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "date": "2026-12-17"
   }
  ]
 }
