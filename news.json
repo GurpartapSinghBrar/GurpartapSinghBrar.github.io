@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-18T12:48:10Z",
+ "updated": "2026-12-18T22:00:16Z",
  "kev": [
+  {
+   "id": "CVE-2026-155117",
+   "title": "Mitel MiCollab",
+   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155112",
+   "title": "Mitel MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155111",
+   "title": "Mitel MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-152079",
+   "title": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-152070",
+   "title": "Acronis Backup",
+   "name": "Acronis Backup Improper Authorization Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146888",
+   "title": "Mitel MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146879",
+   "title": "Mitel MiCollab",
+   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146868",
+   "title": "Mitel MiCollab and MiVoice",
+   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146859",
+   "title": "Mitel MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146857",
+   "title": "Mitel MiCollab",
+   "name": "Mitel MiCollab SQL Injection Vulnerability",
+   "date": "2026-12-18",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-154269",
    "title": "Drupal Core",
@@ -14,102 +84,14 @@
    "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
    "date": "2026-12-17",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2026-133146",
-   "title": "Ping Identity PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "date": "2026-12-17",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-86934",
-   "title": "Claris FileMaker Server",
-   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-58073",
-   "title": "Veeam Service Provider Console",
-   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-58072",
-   "title": "Veeam Service Provider Console",
-   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-41225",
-   "title": "F5 BIG-IP",
-   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-145705",
-   "title": "Microsoft Windows",
-   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-142383",
-   "title": "Fortinet FortiWeb",
-   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-131524",
-   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-120017",
-   "title": "SAP NetWeaver AS ABAP and ABAP Platform",
-   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2025-54249",
-   "title": "Adobe Experience Manager",
-   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "date": "2026-12-16",
-   "ransomware": false
   }
  ],
  "nvd": [
-  {
-   "id": "CVE-2026-155217",
-   "date": "2026-12-18",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injecti"
-  },
-  {
-   "id": "CVE-2026-155294",
-   "date": "2026-12-18",
-   "score": 10.0,
-   "desc": "A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of the file /cgi-bin/cstecgi.cgi?t=app of the component shttpd. Executing a manipulation of the argumen"
-  },
   {
    "id": "CVE-2026-155295",
    "date": "2026-12-18",
    "score": 10.0,
    "desc": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing"
-  },
-  {
-   "id": "CVE-2026-155178",
-   "date": "2026-12-18",
-   "score": 9.9,
-   "desc": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-b"
   },
   {
    "id": "CVE-2026-155181",
@@ -118,49 +100,72 @@
    "desc": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote explo"
   },
   {
-   "id": "CVE-2026-155182",
-   "date": "2026-12-18",
-   "score": 9.9,
-   "desc": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The"
-  },
-  {
-   "id": "CVE-2026-154903",
-   "date": "2026-12-18",
-   "score": 9.9,
-   "desc": "A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecycle Manager (OLM) v0 on clusters with role aggregation enabled, a user holding namespace-scoped edit o"
-  },
-  {
-   "id": "CVE-2026-138673",
+   "id": "CVE-2026-128891",
    "date": "2026-12-18",
    "score": 9.8,
-   "desc": "Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim \u015eirketi SanalPosPRO PrestaShop Payment Module allows Authentication Bypass.\n\nThis issue affects SanalPosPRO PrestaShop Pay"
+   "desc": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04\u00a0could allow a remote attacker to execute arbitrary code due to use of a "
   },
   {
-   "id": "CVE-2026-155183",
+   "id": "CVE-2026-155908",
+   "date": "2026-12-18",
+   "score": 9.8,
+   "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can sen"
+  },
+  {
+   "id": "CVE-2026-155911",
+   "date": "2026-12-18",
+   "score": 9.8,
+   "desc": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. "
+  },
+  {
+   "id": "CVE-2026-155912",
+   "date": "2026-12-18",
+   "score": 9.8,
+   "desc": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell m"
+  },
+  {
+   "id": "CVE-2026-155920",
+   "date": "2026-12-18",
+   "score": 9.8,
+   "desc": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Att"
+  },
+  {
+   "id": "CVE-2026-155597",
+   "date": "2026-12-18",
+   "score": 9.6,
+   "desc": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID"
+  },
+  {
+   "id": "CVE-2026-155680",
    "date": "2026-12-18",
    "score": 9.1,
-   "desc": "A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection"
-  },
-  {
-   "id": "CVE-2026-155219",
-   "date": "2026-12-18",
-   "score": 9.1,
-   "desc": "A flaw has been found in Linksys LN1400, MBE7000 and MX6200 1.0.14. Affected is the function stopBlinkingNodeLed of the file setup.lua of the component JNAP StopBlinkingNodeLed. This manipulation of the argument delayTim"
-  },
-  {
-   "id": "CVE-2026-155218",
-   "date": "2026-12-18",
-   "score": 9.0,
-   "desc": "A vulnerability was detected in Tenda HG9 and HG10 56.1.1.11. This impacts the function formImportOMCIShell of the component Boa. The manipulation of the argument File results in os command injection. The attack may be p"
+   "desc": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. "
   },
   {
    "id": "CVE-2026-154860",
    "date": "2026-12-17",
    "score": 10.0,
    "desc": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The m"
+  },
+  {
+   "id": "CVE-2026-154719",
+   "date": "2026-12-17",
+   "score": 9.8,
+   "desc": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can "
+  },
+  {
+   "id": "CVE-2026-154822",
+   "date": "2026-12-17",
+   "score": 9.8,
+   "desc": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Att"
   }
  ],
  "advisories": [
+  {
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-18"
+  },
   {
    "title": "Inductive Automation Ignition",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
@@ -209,11 +214,6 @@
   {
    "title": "Netis Systems MW5360",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Oxford Instruments Imaris Viewer",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
    "date": "2026-12-17"
   },
   {
