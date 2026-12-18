@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:25:20Z",
+ "updated": "2026-12-18T12:48:10Z",
  "kev": [
   {
    "id": "CVE-2026-154269",
@@ -88,6 +88,24 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-155217",
+   "date": "2026-12-18",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injecti"
+  },
+  {
+   "id": "CVE-2026-155294",
+   "date": "2026-12-18",
+   "score": 10.0,
+   "desc": "A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of the file /cgi-bin/cstecgi.cgi?t=app of the component shttpd. Executing a manipulation of the argumen"
+  },
+  {
+   "id": "CVE-2026-155295",
+   "date": "2026-12-18",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing"
+  },
+  {
    "id": "CVE-2026-155178",
    "date": "2026-12-18",
    "score": 9.9,
@@ -106,58 +124,40 @@
    "desc": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The"
   },
   {
+   "id": "CVE-2026-154903",
+   "date": "2026-12-18",
+   "score": 9.9,
+   "desc": "A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecycle Manager (OLM) v0 on clusters with role aggregation enabled, a user holding namespace-scoped edit o"
+  },
+  {
+   "id": "CVE-2026-138673",
+   "date": "2026-12-18",
+   "score": 9.8,
+   "desc": "Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim \u015eirketi SanalPosPRO PrestaShop Payment Module allows Authentication Bypass.\n\nThis issue affects SanalPosPRO PrestaShop Pay"
+  },
+  {
    "id": "CVE-2026-155183",
    "date": "2026-12-18",
    "score": 9.1,
    "desc": "A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection"
   },
   {
+   "id": "CVE-2026-155219",
+   "date": "2026-12-18",
+   "score": 9.1,
+   "desc": "A flaw has been found in Linksys LN1400, MBE7000 and MX6200 1.0.14. Affected is the function stopBlinkingNodeLed of the file setup.lua of the component JNAP StopBlinkingNodeLed. This manipulation of the argument delayTim"
+  },
+  {
+   "id": "CVE-2026-155218",
+   "date": "2026-12-18",
+   "score": 9.0,
+   "desc": "A vulnerability was detected in Tenda HG9 and HG10 56.1.1.11. This impacts the function formImportOMCIShell of the component Boa. The manipulation of the argument File results in os command injection. The attack may be p"
+  },
+  {
    "id": "CVE-2026-154860",
    "date": "2026-12-17",
    "score": 10.0,
    "desc": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The m"
-  },
-  {
-   "id": "CVE-2026-154719",
-   "date": "2026-12-17",
-   "score": 9.8,
-   "desc": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can "
-  },
-  {
-   "id": "CVE-2026-154822",
-   "date": "2026-12-17",
-   "score": 9.8,
-   "desc": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Att"
-  },
-  {
-   "id": "CVE-2026-154827",
-   "date": "2026-12-17",
-   "score": 9.8,
-   "desc": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply cra"
-  },
-  {
-   "id": "CVE-2022-51036",
-   "date": "2026-12-17",
-   "score": 9.8,
-   "desc": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authent"
-  },
-  {
-   "id": "CVE-2026-125148",
-   "date": "2026-12-17",
-   "score": 9.8,
-   "desc": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network."
-  },
-  {
-   "id": "CVE-2026-122186",
-   "date": "2026-12-17",
-   "score": 9.3,
-   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network."
-  },
-  {
-   "id": "CVE-2026-137380",
-   "date": "2026-12-17",
-   "score": 9.1,
-   "desc": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor."
   }
  ],
  "advisories": [
