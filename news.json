@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:06:49Z",
+ "updated": "2026-12-18T05:25:20Z",
  "kev": [
   {
    "id": "CVE-2026-154269",
@@ -88,16 +88,34 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-155178",
+   "date": "2026-12-18",
+   "score": 9.9,
+   "desc": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-b"
+  },
+  {
+   "id": "CVE-2026-155181",
+   "date": "2026-12-18",
+   "score": 9.9,
+   "desc": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote explo"
+  },
+  {
+   "id": "CVE-2026-155182",
+   "date": "2026-12-18",
+   "score": 9.9,
+   "desc": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The"
+  },
+  {
+   "id": "CVE-2026-155183",
+   "date": "2026-12-18",
+   "score": 9.1,
+   "desc": "A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection"
+  },
+  {
    "id": "CVE-2026-154860",
    "date": "2026-12-17",
    "score": 10.0,
    "desc": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The m"
-  },
-  {
-   "id": "CVE-2026-154142",
-   "date": "2026-12-17",
-   "score": 9.9,
-   "desc": "Incorrect Authorization vulnerability in HAVELSAN A.\u015e. Liman MYS allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Liman MYS: from 2.3.5-1136 before 2.3.7."
   },
   {
    "id": "CVE-2026-154719",
@@ -124,40 +142,22 @@
    "desc": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authent"
   },
   {
+   "id": "CVE-2026-125148",
+   "date": "2026-12-17",
+   "score": 9.8,
+   "desc": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network."
+  },
+  {
+   "id": "CVE-2026-122186",
+   "date": "2026-12-17",
+   "score": 9.3,
+   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network."
+  },
+  {
    "id": "CVE-2026-137380",
    "date": "2026-12-17",
    "score": 9.1,
    "desc": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor."
-  },
-  {
-   "id": "CVE-2026-153349",
-   "date": "2026-12-16",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the arg"
-  },
-  {
-   "id": "CVE-2026-153405",
-   "date": "2026-12-16",
-   "score": 10.0,
-   "desc": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remot"
-  },
-  {
-   "id": "CVE-2026-154632",
-   "date": "2026-12-16",
-   "score": 9.9,
-   "desc": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint"
-  },
-  {
-   "id": "CVE-2026-133427",
-   "date": "2026-12-16",
-   "score": 9.8,
-   "desc": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the reque"
-  },
-  {
-   "id": "CVE-2026-154162",
-   "date": "2026-12-16",
-   "score": 9.8,
-   "desc": "aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one logi"
   }
  ],
  "advisories": [
