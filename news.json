@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:19:17Z",
+ "updated": "2026-12-20T21:37:54Z",
  "kev": [
   {
    "id": "CVE-2026-155117",
@@ -88,76 +88,76 @@
  ],
  "nvd": [
   {
-   "id": "CVE-2026-155295",
-   "date": "2026-12-18",
+   "id": "CVE-2026-155980",
+   "date": "2026-12-20",
    "score": 10.0,
-   "desc": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing"
+   "desc": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command inject"
   },
   {
-   "id": "CVE-2026-155181",
-   "date": "2026-12-18",
+   "id": "CVE-2026-155981",
+   "date": "2026-12-20",
+   "score": 10.0,
+   "desc": "A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os comma"
+  },
+  {
+   "id": "CVE-2026-155983",
+   "date": "2026-12-20",
+   "score": 10.0,
+   "desc": "A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the function cloud_user_list_add of the file /www/json/get_func.lua of the component JSON Dispatcher. Executing a manipulation of the argu"
+  },
+  {
+   "id": "CVE-2026-155984",
+   "date": "2026-12-20",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerability affects unknown code of the file /www/cgi/ssi. The manipulation leads to missing authentication. The attack can be initiated r"
+  },
+  {
+   "id": "CVE-2026-155989",
+   "date": "2026-12-20",
+   "score": 10.0,
+   "desc": "A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts an unknown function of the file /usr/sbin/sct_server. The manipulation leads to os command injection. The attack is possible to be "
+  },
+  {
+   "id": "CVE-2026-155991",
+   "date": "2026-12-20",
+   "score": 10.0,
+   "desc": "A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vulnerability is the function verify_linksys_header of the file /usr/sbin/fwcc of the component Firmware Update. This manipulation cau"
+  },
+  {
+   "id": "CVE-2026-156190",
+   "date": "2026-12-20",
+   "score": 10.0,
+   "desc": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. T"
+  },
+  {
+   "id": "CVE-2026-156191",
+   "date": "2026-12-20",
+   "score": 10.0,
+   "desc": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buf"
+  },
+  {
+   "id": "CVE-2026-156192",
+   "date": "2026-12-20",
+   "score": 10.0,
+   "desc": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentic"
+  },
+  {
+   "id": "CVE-2026-155969",
+   "date": "2026-12-20",
    "score": 9.9,
-   "desc": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote explo"
+   "desc": "A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setSWMOption of the file /cgi-bin/mainfunction.cgi of the component Switch Management. Such manipulation of the argument mac_addr lead"
   },
   {
-   "id": "CVE-2026-128891",
-   "date": "2026-12-18",
-   "score": 9.8,
-   "desc": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04\u00a0could allow a remote attacker to execute arbitrary code due to use of a "
+   "id": "CVE-2026-155970",
+   "date": "2026-12-20",
+   "score": 9.9,
+   "desc": "A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation "
   },
   {
-   "id": "CVE-2026-155908",
-   "date": "2026-12-18",
-   "score": 9.8,
-   "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can sen"
-  },
-  {
-   "id": "CVE-2026-155911",
-   "date": "2026-12-18",
-   "score": 9.8,
-   "desc": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. "
-  },
-  {
-   "id": "CVE-2026-155912",
-   "date": "2026-12-18",
-   "score": 9.8,
-   "desc": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell m"
-  },
-  {
-   "id": "CVE-2026-155920",
-   "date": "2026-12-18",
-   "score": 9.8,
-   "desc": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Att"
-  },
-  {
-   "id": "CVE-2026-155597",
-   "date": "2026-12-18",
-   "score": 9.6,
-   "desc": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID"
-  },
-  {
-   "id": "CVE-2026-155680",
-   "date": "2026-12-18",
-   "score": 9.1,
-   "desc": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. "
-  },
-  {
-   "id": "CVE-2026-154860",
-   "date": "2026-12-17",
-   "score": 10.0,
-   "desc": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The m"
-  },
-  {
-   "id": "CVE-2026-154719",
-   "date": "2026-12-17",
-   "score": 9.8,
-   "desc": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can "
-  },
-  {
-   "id": "CVE-2026-154822",
-   "date": "2026-12-17",
-   "score": 9.8,
-   "desc": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Att"
+   "id": "CVE-2026-155988",
+   "date": "2026-12-20",
+   "score": 9.9,
+   "desc": "A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943. This affects an unknown function of the file /usr/sbin/offline-notifier.cron. Executing a manipulation can lead to os command injection. The att"
   }
  ],
  "advisories": [
