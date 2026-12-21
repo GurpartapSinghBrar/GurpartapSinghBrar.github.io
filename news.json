@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:42:13Z",
+ "updated": "2026-12-21T15:25:22Z",
  "kev": [
   {
    "id": "CVE-2026-155117",
@@ -88,76 +88,76 @@
  ],
  "nvd": [
   {
-   "id": "CVE-2026-155980",
-   "date": "2026-12-20",
+   "id": "CVE-2026-156196",
+   "date": "2026-12-21",
    "score": 10.0,
-   "desc": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command inject"
+   "desc": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads t"
   },
   {
-   "id": "CVE-2026-155981",
-   "date": "2026-12-20",
+   "id": "CVE-2026-156211",
+   "date": "2026-12-21",
    "score": 10.0,
-   "desc": "A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os comma"
+   "desc": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argum"
   },
   {
-   "id": "CVE-2026-155983",
-   "date": "2026-12-20",
+   "id": "CVE-2026-156212",
+   "date": "2026-12-21",
    "score": 10.0,
-   "desc": "A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the function cloud_user_list_add of the file /www/json/get_func.lua of the component JSON Dispatcher. Executing a manipulation of the argu"
+   "desc": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in s"
   },
   {
-   "id": "CVE-2026-155984",
-   "date": "2026-12-20",
+   "id": "CVE-2026-156226",
+   "date": "2026-12-21",
    "score": 10.0,
-   "desc": "A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerability affects unknown code of the file /www/cgi/ssi. The manipulation leads to missing authentication. The attack can be initiated r"
+   "desc": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible"
   },
   {
-   "id": "CVE-2026-155989",
-   "date": "2026-12-20",
+   "id": "CVE-2026-156245",
+   "date": "2026-12-21",
    "score": 10.0,
-   "desc": "A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts an unknown function of the file /usr/sbin/sct_server. The manipulation leads to os command injection. The attack is possible to be "
+   "desc": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be i"
   },
   {
-   "id": "CVE-2026-155991",
-   "date": "2026-12-20",
-   "score": 10.0,
-   "desc": "A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vulnerability is the function verify_linksys_header of the file /usr/sbin/fwcc of the component Firmware Update. This manipulation cau"
-  },
-  {
-   "id": "CVE-2026-156190",
-   "date": "2026-12-20",
-   "score": 10.0,
-   "desc": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. T"
-  },
-  {
-   "id": "CVE-2026-156191",
-   "date": "2026-12-20",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buf"
-  },
-  {
-   "id": "CVE-2026-156192",
-   "date": "2026-12-20",
-   "score": 10.0,
-   "desc": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentic"
-  },
-  {
-   "id": "CVE-2026-155969",
-   "date": "2026-12-20",
+   "id": "CVE-2026-156197",
+   "date": "2026-12-21",
    "score": 9.9,
-   "desc": "A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setSWMOption of the file /cgi-bin/mainfunction.cgi of the component Switch Management. Such manipulation of the argument mac_addr lead"
+   "desc": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in o"
   },
   {
-   "id": "CVE-2026-155970",
-   "date": "2026-12-20",
+   "id": "CVE-2026-156215",
+   "date": "2026-12-21",
    "score": 9.9,
-   "desc": "A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation "
+   "desc": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injecti"
   },
   {
-   "id": "CVE-2026-155988",
-   "date": "2026-12-20",
+   "id": "CVE-2026-156216",
+   "date": "2026-12-21",
    "score": 9.9,
-   "desc": "A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943. This affects an unknown function of the file /usr/sbin/offline-notifier.cron. Executing a manipulation can lead to os command injection. The att"
+   "desc": "A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the argument exeshell causes os command injection. T"
+  },
+  {
+   "id": "CVE-2026-156218",
+   "date": "2026-12-21",
+   "score": 9.9,
+   "desc": "A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitat"
+  },
+  {
+   "id": "CVE-2026-156232",
+   "date": "2026-12-21",
+   "score": 9.8,
+   "desc": "A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argum"
+  },
+  {
+   "id": "CVE-2026-156301",
+   "date": "2026-12-21",
+   "score": 9.8,
+   "desc": "HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated network attackers can log "
+  },
+  {
+   "id": "CVE-2026-156316",
+   "date": "2026-12-21",
+   "score": 9.8,
+   "desc": "Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privilegedMode in CreateProje"
   }
  ],
  "advisories": [
