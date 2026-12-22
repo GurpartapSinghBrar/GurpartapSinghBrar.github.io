@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:25:22Z",
+ "updated": "2026-12-22T00:38:01Z",
  "kev": [
   {
    "id": "CVE-2026-155117",
@@ -88,6 +88,24 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-156581",
+   "date": "2026-12-22",
+   "score": 9.9,
+   "desc": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be ini"
+  },
+  {
+   "id": "CVE-2026-156584",
+   "date": "2026-12-22",
+   "score": 9.9,
+   "desc": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote explo"
+  },
+  {
+   "id": "CVE-2026-156583",
+   "date": "2026-12-22",
+   "score": 9.1,
+   "desc": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injecti"
+  },
+  {
    "id": "CVE-2026-156196",
    "date": "2026-12-21",
    "score": 10.0,
@@ -118,6 +136,18 @@
    "desc": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be i"
   },
   {
+   "id": "CVE-2026-156256",
+   "date": "2026-12-21",
+   "score": 10.0,
+   "desc": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Perform"
+  },
+  {
+   "id": "CVE-2026-156281",
+   "date": "2026-12-21",
+   "score": 10.0,
+   "desc": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p c"
+  },
+  {
    "id": "CVE-2026-156197",
    "date": "2026-12-21",
    "score": 9.9,
@@ -128,36 +158,6 @@
    "date": "2026-12-21",
    "score": 9.9,
    "desc": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injecti"
-  },
-  {
-   "id": "CVE-2026-156216",
-   "date": "2026-12-21",
-   "score": 9.9,
-   "desc": "A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the argument exeshell causes os command injection. T"
-  },
-  {
-   "id": "CVE-2026-156218",
-   "date": "2026-12-21",
-   "score": 9.9,
-   "desc": "A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitat"
-  },
-  {
-   "id": "CVE-2026-156232",
-   "date": "2026-12-21",
-   "score": 9.8,
-   "desc": "A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argum"
-  },
-  {
-   "id": "CVE-2026-156301",
-   "date": "2026-12-21",
-   "score": 9.8,
-   "desc": "HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated network attackers can log "
-  },
-  {
-   "id": "CVE-2026-156316",
-   "date": "2026-12-21",
-   "score": 9.8,
-   "desc": "Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privilegedMode in CreateProje"
   }
  ],
  "advisories": [
