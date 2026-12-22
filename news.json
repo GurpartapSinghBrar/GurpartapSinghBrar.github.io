@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T14:03:27Z",
+ "updated": "2026-12-22T23:08:50Z",
  "kev": [
+  {
+   "id": "CVE-2026-145459",
+   "title": "Apple iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "date": "2026-12-22",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-138442",
+   "title": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "date": "2026-12-22",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-155117",
    "title": "Mitel MiCollab",
@@ -70,20 +84,6 @@
    "name": "Mitel MiCollab SQL Injection Vulnerability",
    "date": "2026-12-18",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2026-154269",
-   "title": "Drupal Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "date": "2026-12-17",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-151754",
-   "title": "Barracuda Networks Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "date": "2026-12-17",
-   "ransomware": false
   }
  ],
  "nvd": [
@@ -94,34 +94,10 @@
    "desc": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly a"
   },
   {
-   "id": "CVE-2026-156588",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service r"
-  },
-  {
    "id": "CVE-2026-156589",
    "date": "2026-12-22",
    "score": 10.0,
    "desc": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer ove"
-  },
-  {
-   "id": "CVE-2026-156590",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. "
-  },
-  {
-   "id": "CVE-2026-156603",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possib"
-  },
-  {
-   "id": "CVE-2026-156605",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can"
   },
   {
    "id": "CVE-2026-156833",
@@ -136,31 +112,60 @@
    "desc": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The ex"
   },
   {
-   "id": "CVE-2026-156581",
+   "id": "CVE-2026-156901",
    "date": "2026-12-22",
-   "score": 9.9,
-   "desc": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be ini"
+   "score": 10.0,
+   "desc": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800"
   },
   {
-   "id": "CVE-2026-156584",
+   "id": "CVE-2026-156911",
    "date": "2026-12-22",
-   "score": 9.9,
-   "desc": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote explo"
+   "score": 10.0,
+   "desc": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryp"
   },
   {
-   "id": "CVE-2026-156586",
+   "id": "CVE-2026-157089",
    "date": "2026-12-22",
-   "score": 9.9,
-   "desc": "A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack "
+   "score": 10.0,
+   "desc": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly availa"
   },
   {
    "id": "CVE-2026-156591",
    "date": "2026-12-22",
    "score": 9.9,
    "desc": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING result"
+  },
+  {
+   "id": "CVE-2026-156546",
+   "date": "2026-12-22",
+   "score": 9.9,
+   "desc": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone,"
+  },
+  {
+   "id": "CVE-2026-119015",
+   "date": "2026-12-22",
+   "score": 9.9,
+   "desc": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged "
+  },
+  {
+   "id": "CVE-2026-119016",
+   "date": "2026-12-22",
+   "score": 9.9,
+   "desc": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit th"
+  },
+  {
+   "id": "CVE-2026-156255",
+   "date": "2026-12-22",
+   "score": 9.9,
+   "desc": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulati"
   }
  ],
  "advisories": [
+  {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-22"
+  },
   {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -209,11 +214,6 @@
   {
    "title": "OFFIS DCMTK",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Netis Systems MW5360",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
    "date": "2026-12-17"
   },
   {
