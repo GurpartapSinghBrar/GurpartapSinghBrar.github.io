@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-23T13:50:46Z",
+ "updated": "2026-12-23T22:57:51Z",
  "kev": [
+  {
+   "id": "CVE-2026-156442",
+   "title": "Quantum CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "date": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-156441",
+   "title": "Quantum CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "date": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-144980",
+   "title": "Six Apart Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "date": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-125615",
+   "title": "Six Apart Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "date": "2026-12-23",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-145459",
    "title": "Apple iOS and iPadOS",
@@ -56,37 +84,33 @@
    "name": "Mitel MiCollab OS Command Injection Vulnerability",
    "date": "2026-12-18",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2026-146879",
-   "title": "Mitel MiCollab",
-   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-146868",
-   "title": "Mitel MiCollab and MiVoice",
-   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-146859",
-   "title": "Mitel MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-146857",
-   "title": "Mitel MiCollab",
-   "name": "Mitel MiCollab SQL Injection Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
   }
  ],
  "nvd": [
+  {
+   "id": "CVE-2026-158535",
+   "date": "2026-12-23",
+   "score": 10.0,
+   "desc": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead t"
+  },
+  {
+   "id": "CVE-2026-158537",
+   "date": "2026-12-23",
+   "score": 10.0,
+   "desc": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in i"
+  },
+  {
+   "id": "CVE-2026-158539",
+   "date": "2026-12-23",
+   "score": 10.0,
+   "desc": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be lau"
+  },
+  {
+   "id": "CVE-2026-158540",
+   "date": "2026-12-23",
+   "score": 10.0,
+   "desc": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. "
+  },
   {
    "id": "CVE-2026-158145",
    "date": "2026-12-23",
@@ -100,22 +124,10 @@
    "desc": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buff"
   },
   {
-   "id": "CVE-2026-157121",
+   "id": "CVE-2026-158534",
    "date": "2026-12-23",
-   "score": 9.8,
-   "desc": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents."
-  },
-  {
-   "id": "CVE-2026-157122",
-   "date": "2026-12-23",
-   "score": 9.8,
-   "desc": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents."
-  },
-  {
-   "id": "CVE-2026-133008",
-   "date": "2026-12-23",
-   "score": 9.8,
-   "desc": "Unrestricted upload of file with dangerous type vulnerability in Yordam Bili\u015fim Teknoloji Dan. E\u011fit. Ve Elekt. Sist. San. Tic. A.\u015e. Yordam Medya Ar\u015fiv Y\u00f6netim Otomasyonu allows Upload a Web Shell to a Web Server.\n\nThis i"
+   "score": 9.9,
+   "desc": "A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of th"
   },
   {
    "id": "CVE-2026-158779",
@@ -124,43 +136,36 @@
    "desc": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers "
   },
   {
-   "id": "CVE-2026-158339",
+   "id": "CVE-2026-158813",
    "date": "2026-12-23",
-   "score": 9.1,
-   "desc": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination file"
+   "score": 9.8,
+   "desc": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/c"
   },
   {
-   "id": "CVE-2026-144413",
+   "id": "CVE-2026-158897",
    "date": "2026-12-23",
-   "score": 9.1,
-   "desc": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` "
+   "score": 9.8,
+   "desc": "tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can sa"
   },
   {
-   "id": "CVE-2026-156587",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly a"
+   "id": "CVE-2026-125351",
+   "date": "2026-12-23",
+   "score": 9.8,
+   "desc": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands du"
   },
   {
-   "id": "CVE-2026-156589",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer ove"
-  },
-  {
-   "id": "CVE-2026-156833",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to s"
-  },
-  {
-   "id": "CVE-2026-156354",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The ex"
+   "id": "CVE-2026-17205",
+   "date": "2026-12-23",
+   "score": 9.8,
+   "desc": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authe"
   }
  ],
  "advisories": [
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-23"
+  },
   {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -214,11 +219,6 @@
   {
    "title": "OFFIS DCMTK",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "LPD-MAX LPD-503",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
    "date": "2026-12-17"
   }
  ]
