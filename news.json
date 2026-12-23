@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:02:12Z",
+ "updated": "2026-12-23T13:50:46Z",
  "kev": [
   {
    "id": "CVE-2026-145459",
@@ -94,10 +94,46 @@
    "desc": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument c"
   },
   {
+   "id": "CVE-2026-158533",
+   "date": "2026-12-23",
+   "score": 9.9,
+   "desc": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buff"
+  },
+  {
+   "id": "CVE-2026-157121",
+   "date": "2026-12-23",
+   "score": 9.8,
+   "desc": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents."
+  },
+  {
+   "id": "CVE-2026-157122",
+   "date": "2026-12-23",
+   "score": 9.8,
+   "desc": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents."
+  },
+  {
+   "id": "CVE-2026-133008",
+   "date": "2026-12-23",
+   "score": 9.8,
+   "desc": "Unrestricted upload of file with dangerous type vulnerability in Yordam Bili\u015fim Teknoloji Dan. E\u011fit. Ve Elekt. Sist. San. Tic. A.\u015e. Yordam Medya Ar\u015fiv Y\u00f6netim Otomasyonu allows Upload a Web Shell to a Web Server.\n\nThis i"
+  },
+  {
+   "id": "CVE-2026-158779",
+   "date": "2026-12-23",
+   "score": 9.8,
+   "desc": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers "
+  },
+  {
    "id": "CVE-2026-158339",
    "date": "2026-12-23",
    "score": 9.1,
    "desc": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination file"
+  },
+  {
+   "id": "CVE-2026-144413",
+   "date": "2026-12-23",
+   "score": 9.1,
+   "desc": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` "
   },
   {
    "id": "CVE-2026-156587",
@@ -122,42 +158,6 @@
    "date": "2026-12-22",
    "score": 10.0,
    "desc": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The ex"
-  },
-  {
-   "id": "CVE-2026-156901",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800"
-  },
-  {
-   "id": "CVE-2026-156911",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryp"
-  },
-  {
-   "id": "CVE-2026-157089",
-   "date": "2026-12-22",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly availa"
-  },
-  {
-   "id": "CVE-2026-156591",
-   "date": "2026-12-22",
-   "score": 9.9,
-   "desc": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING result"
-  },
-  {
-   "id": "CVE-2026-156546",
-   "date": "2026-12-22",
-   "score": 9.9,
-   "desc": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone,"
-  },
-  {
-   "id": "CVE-2026-156255",
-   "date": "2026-12-22",
-   "score": 9.9,
-   "desc": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulati"
   }
  ],
  "advisories": [
