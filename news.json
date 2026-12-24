@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:57:51Z",
+ "updated": "2026-12-24T06:07:16Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -88,6 +88,42 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-159152",
+   "date": "2026-12-24",
+   "score": 10.0,
+   "desc": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can reques"
+  },
+  {
+   "id": "CVE-2026-159153",
+   "date": "2026-12-24",
+   "score": 9.8,
+   "desc": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/<path> route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send .."
+  },
+  {
+   "id": "CVE-2026-159174",
+   "date": "2026-12-24",
+   "score": 9.8,
+   "desc": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences t"
+  },
+  {
+   "id": "CVE-2026-159138",
+   "date": "2026-12-24",
+   "score": 9.1,
+   "desc": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlli"
+  },
+  {
+   "id": "CVE-2026-159159",
+   "date": "2026-12-24",
+   "score": 9.1,
+   "desc": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Un"
+  },
+  {
+   "id": "CVE-2026-159160",
+   "date": "2026-12-24",
+   "score": 9.1,
+   "desc": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix strippin"
+  },
+  {
    "id": "CVE-2026-158535",
    "date": "2026-12-23",
    "score": 10.0,
@@ -122,42 +158,6 @@
    "date": "2026-12-23",
    "score": 9.9,
    "desc": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buff"
-  },
-  {
-   "id": "CVE-2026-158534",
-   "date": "2026-12-23",
-   "score": 9.9,
-   "desc": "A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of th"
-  },
-  {
-   "id": "CVE-2026-158779",
-   "date": "2026-12-23",
-   "score": 9.8,
-   "desc": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers "
-  },
-  {
-   "id": "CVE-2026-158813",
-   "date": "2026-12-23",
-   "score": 9.8,
-   "desc": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/c"
-  },
-  {
-   "id": "CVE-2026-158897",
-   "date": "2026-12-23",
-   "score": 9.8,
-   "desc": "tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can sa"
-  },
-  {
-   "id": "CVE-2026-125351",
-   "date": "2026-12-23",
-   "score": 9.8,
-   "desc": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands du"
-  },
-  {
-   "id": "CVE-2026-17205",
-   "date": "2026-12-23",
-   "score": 9.8,
-   "desc": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authe"
   }
  ],
  "advisories": [
