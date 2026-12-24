@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:54:58Z",
+ "updated": "2026-12-24T22:56:32Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -94,6 +94,24 @@
    "desc": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can reques"
   },
   {
+   "id": "CVE-2026-159443",
+   "date": "2026-12-24",
+   "score": 10.0,
+   "desc": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default"
+  },
+  {
+   "id": "CVE-2026-159562",
+   "date": "2026-12-24",
+   "score": 9.9,
+   "desc": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory "
+  },
+  {
+   "id": "CVE-2026-159564",
+   "date": "2026-12-24",
+   "score": 9.9,
+   "desc": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCha"
+  },
+  {
    "id": "CVE-2026-159153",
    "date": "2026-12-24",
    "score": 9.8,
@@ -104,6 +122,12 @@
    "date": "2026-12-24",
    "score": 9.8,
    "desc": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences t"
+  },
+  {
+   "id": "CVE-2020-37295",
+   "date": "2026-12-24",
+   "score": 9.8,
+   "desc": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can i"
   },
   {
    "id": "CVE-2026-159138",
@@ -124,40 +148,16 @@
    "desc": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix strippin"
   },
   {
+   "id": "CVE-2026-159417",
+   "date": "2026-12-24",
+   "score": 9.1,
+   "desc": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attac"
+  },
+  {
    "id": "CVE-2026-158535",
    "date": "2026-12-23",
    "score": 10.0,
    "desc": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead t"
-  },
-  {
-   "id": "CVE-2026-158537",
-   "date": "2026-12-23",
-   "score": 10.0,
-   "desc": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in i"
-  },
-  {
-   "id": "CVE-2026-158539",
-   "date": "2026-12-23",
-   "score": 10.0,
-   "desc": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be lau"
-  },
-  {
-   "id": "CVE-2026-158540",
-   "date": "2026-12-23",
-   "score": 10.0,
-   "desc": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. "
-  },
-  {
-   "id": "CVE-2026-158145",
-   "date": "2026-12-23",
-   "score": 9.9,
-   "desc": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument c"
-  },
-  {
-   "id": "CVE-2026-158533",
-   "date": "2026-12-23",
-   "score": 9.9,
-   "desc": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buff"
   }
  ],
  "advisories": [
