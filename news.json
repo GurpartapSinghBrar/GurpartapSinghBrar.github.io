@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:56:32Z",
+ "updated": "2026-12-25T06:01:52Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -88,6 +88,18 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-159640",
+   "date": "2026-12-25",
+   "score": 9.9,
+   "desc": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. "
+  },
+  {
+   "id": "CVE-2026-159629",
+   "date": "2026-12-25",
+   "score": 9.1,
+   "desc": "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can"
+  },
+  {
    "id": "CVE-2026-159152",
    "date": "2026-12-24",
    "score": 10.0,
@@ -146,18 +158,6 @@
    "date": "2026-12-24",
    "score": 9.1,
    "desc": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix strippin"
-  },
-  {
-   "id": "CVE-2026-159417",
-   "date": "2026-12-24",
-   "score": 9.1,
-   "desc": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attac"
-  },
-  {
-   "id": "CVE-2026-158535",
-   "date": "2026-12-23",
-   "score": 10.0,
-   "desc": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead t"
   }
  ],
  "advisories": [
