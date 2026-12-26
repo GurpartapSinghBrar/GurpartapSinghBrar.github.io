@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:06:03Z",
+ "updated": "2026-12-26T21:51:29Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -100,6 +100,30 @@
    "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
   },
   {
+   "id": "CVE-2026-160205",
+   "date": "2026-12-26",
+   "score": 9.8,
+   "desc": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching "
+  },
+  {
+   "id": "CVE-2026-160222",
+   "date": "2026-12-26",
+   "score": 9.8,
+   "desc": "Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted valu"
+  },
+  {
+   "id": "CVE-2026-160227",
+   "date": "2026-12-26",
+   "score": 9.8,
+   "desc": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowi"
+  },
+  {
+   "id": "CVE-2026-160235",
+   "date": "2026-12-26",
+   "score": 9.8,
+   "desc": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/*"
+  },
+  {
    "id": "CVE-2026-160190",
    "date": "2026-12-26",
    "score": 9.4,
@@ -118,22 +142,10 @@
    "desc": "OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authent"
   },
   {
-   "id": "CVE-2026-160093",
-   "date": "2026-12-26",
-   "score": 9.1,
-   "desc": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse"
-  },
-  {
    "id": "CVE-2026-160189",
    "date": "2026-12-26",
    "score": 9.1,
    "desc": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
-  },
-  {
-   "id": "CVE-2026-159640",
-   "date": "2026-12-25",
-   "score": 9.9,
-   "desc": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. "
   },
   {
    "id": "CVE-2026-159629",
@@ -146,18 +158,6 @@
    "date": "2026-12-24",
    "score": 10.0,
    "desc": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can reques"
-  },
-  {
-   "id": "CVE-2026-159443",
-   "date": "2026-12-24",
-   "score": 10.0,
-   "desc": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default"
-  },
-  {
-   "id": "CVE-2026-159562",
-   "date": "2026-12-24",
-   "score": 9.9,
-   "desc": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory "
   }
  ],
  "advisories": [
