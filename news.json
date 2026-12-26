@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:54:43Z",
+ "updated": "2026-12-26T13:06:03Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -94,6 +94,18 @@
    "desc": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. "
   },
   {
+   "id": "CVE-2026-160191",
+   "date": "2026-12-26",
+   "score": 9.8,
+   "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
+  },
+  {
+   "id": "CVE-2026-160190",
+   "date": "2026-12-26",
+   "score": 9.4,
+   "desc": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
+  },
+  {
    "id": "CVE-2026-160086",
    "date": "2026-12-26",
    "score": 9.1,
@@ -110,6 +122,12 @@
    "date": "2026-12-26",
    "score": 9.1,
    "desc": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse"
+  },
+  {
+   "id": "CVE-2026-160189",
+   "date": "2026-12-26",
+   "score": 9.1,
+   "desc": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
   },
   {
    "id": "CVE-2026-159640",
@@ -140,24 +158,6 @@
    "date": "2026-12-24",
    "score": 9.9,
    "desc": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory "
-  },
-  {
-   "id": "CVE-2026-159153",
-   "date": "2026-12-24",
-   "score": 9.8,
-   "desc": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/<path> route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send .."
-  },
-  {
-   "id": "CVE-2026-159174",
-   "date": "2026-12-24",
-   "score": 9.8,
-   "desc": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences t"
-  },
-  {
-   "id": "CVE-2020-37295",
-   "date": "2026-12-24",
-   "score": 9.8,
-   "desc": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can i"
   }
  ],
  "advisories": [
