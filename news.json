@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:19:50Z",
+ "updated": "2026-12-27T22:17:55Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -94,70 +94,70 @@
    "desc": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the "
   },
   {
-   "id": "CVE-2026-160131",
-   "date": "2026-12-26",
+   "id": "CVE-2026-160180",
+   "date": "2026-12-27",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launch"
+  },
+  {
+   "id": "CVE-2026-160185",
+   "date": "2026-12-27",
+   "score": 9.9,
+   "desc": "A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command in"
+  },
+  {
+   "id": "CVE-2026-160307",
+   "date": "2026-12-27",
+   "score": 9.9,
+   "desc": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be "
+  },
+  {
+   "id": "CVE-2026-160308",
+   "date": "2026-12-27",
+   "score": 9.9,
+   "desc": "A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack "
+  },
+  {
+   "id": "CVE-2026-160309",
+   "date": "2026-12-27",
+   "score": 9.9,
+   "desc": "A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument compo"
+  },
+  {
+   "id": "CVE-2026-160310",
+   "date": "2026-12-27",
+   "score": 9.9,
+   "desc": "A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceNam"
+  },
+  {
+   "id": "CVE-2026-160551",
+   "date": "2026-12-27",
    "score": 9.8,
-   "desc": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. "
+   "desc": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. A"
   },
   {
-   "id": "CVE-2026-160191",
-   "date": "2026-12-26",
+   "id": "CVE-2026-160555",
+   "date": "2026-12-27",
    "score": 9.8,
-   "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
+   "desc": "brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the "
   },
   {
-   "id": "CVE-2026-160205",
-   "date": "2026-12-26",
-   "score": 9.8,
-   "desc": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching "
+   "id": "CVE-2026-160196",
+   "date": "2026-12-27",
+   "score": 9.6,
+   "desc": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Perfo"
   },
   {
-   "id": "CVE-2026-160222",
-   "date": "2026-12-26",
-   "score": 9.8,
-   "desc": "Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted valu"
+   "id": "CVE-2026-160242",
+   "date": "2026-12-27",
+   "score": 9.6,
+   "desc": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack ne"
   },
   {
-   "id": "CVE-2026-160227",
-   "date": "2026-12-26",
-   "score": 9.8,
-   "desc": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowi"
-  },
-  {
-   "id": "CVE-2026-160235",
-   "date": "2026-12-26",
-   "score": 9.8,
-   "desc": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/*"
-  },
-  {
-   "id": "CVE-2026-160415",
-   "date": "2026-12-26",
-   "score": 9.8,
-   "desc": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject s"
-  },
-  {
-   "id": "CVE-2026-160190",
-   "date": "2026-12-26",
-   "score": 9.4,
-   "desc": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
-  },
-  {
-   "id": "CVE-2026-160086",
-   "date": "2026-12-26",
+   "id": "CVE-2026-160556",
+   "date": "2026-12-27",
    "score": 9.1,
-   "desc": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers c"
-  },
-  {
-   "id": "CVE-2026-160090",
-   "date": "2026-12-26",
-   "score": 9.1,
-   "desc": "OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authent"
-  },
-  {
-   "id": "CVE-2026-160189",
-   "date": "2026-12-26",
-   "score": 9.1,
-   "desc": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
+   "desc": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST "
   }
  ],
  "advisories": [
