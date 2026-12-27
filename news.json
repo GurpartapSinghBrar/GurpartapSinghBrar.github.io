@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:51:29Z",
+ "updated": "2026-12-27T05:47:35Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -124,6 +124,12 @@
    "desc": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/*"
   },
   {
+   "id": "CVE-2026-160415",
+   "date": "2026-12-26",
+   "score": 9.8,
+   "desc": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject s"
+  },
+  {
    "id": "CVE-2026-160190",
    "date": "2026-12-26",
    "score": 9.4,
@@ -148,16 +154,10 @@
    "desc": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
   },
   {
-   "id": "CVE-2026-159629",
-   "date": "2026-12-25",
+   "id": "CVE-2026-160414",
+   "date": "2026-12-26",
    "score": 9.1,
-   "desc": "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can"
-  },
-  {
-   "id": "CVE-2026-159152",
-   "date": "2026-12-24",
-   "score": 10.0,
-   "desc": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can reques"
+   "desc": "OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authent"
   }
  ],
  "advisories": [
