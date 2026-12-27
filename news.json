@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:47:35Z",
+ "updated": "2026-12-27T13:19:50Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -88,6 +88,12 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-160176",
+   "date": "2026-12-27",
+   "score": 10.0,
+   "desc": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the "
+  },
+  {
    "id": "CVE-2026-160131",
    "date": "2026-12-26",
    "score": 9.8,
@@ -152,12 +158,6 @@
    "date": "2026-12-26",
    "score": 9.1,
    "desc": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
-  },
-  {
-   "id": "CVE-2026-160414",
-   "date": "2026-12-26",
-   "score": 9.1,
-   "desc": "OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authent"
   }
  ],
  "advisories": [
