@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-28T06:37:59Z",
+ "updated": "2026-12-28T22:29:23Z",
  "kev": [
+  {
+   "id": "CVE-2026-155261",
+   "title": "Rocket Software Rocket Terminal Emulator",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "date": "2026-12-28",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-152654",
+   "title": "SonicWall SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-28",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-139968",
+   "title": "Six Apart Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "date": "2026-12-28",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-156442",
    "title": "Quantum CatDV",
@@ -63,77 +84,26 @@
    "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
    "date": "2026-12-18",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2026-152079",
-   "title": "Acronis Backup",
-   "name": "Acronis Backup OS Command Injection Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-152070",
-   "title": "Acronis Backup",
-   "name": "Acronis Backup Improper Authorization Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-146888",
-   "title": "Mitel MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
   }
  ],
  "nvd": [
   {
-   "id": "CVE-2026-160651",
-   "date": "2026-12-28",
-   "score": 10.0,
-   "desc": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote "
-  },
-  {
-   "id": "CVE-2026-160487",
-   "date": "2026-12-28",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It i"
-  },
-  {
-   "id": "CVE-2026-160464",
-   "date": "2026-12-28",
-   "score": 9.9,
-   "desc": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of th"
-  },
-  {
-   "id": "CVE-2026-160657",
+   "id": "CVE-2026-160954",
    "date": "2026-12-28",
    "score": 9.8,
-   "desc": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and Proce"
+   "desc": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a"
   },
   {
-   "id": "CVE-2026-160675",
+   "id": "CVE-2026-160777",
    "date": "2026-12-28",
    "score": 9.8,
-   "desc": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can regis"
+   "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes a"
   },
   {
-   "id": "CVE-2026-160465",
+   "id": "CVE-2026-160960",
    "date": "2026-12-28",
    "score": 9.1,
-   "desc": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulati"
-  },
-  {
-   "id": "CVE-2026-160639",
-   "date": "2026-12-28",
-   "score": 9.0,
-   "desc": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a m"
-  },
-  {
-   "id": "CVE-2026-160176",
-   "date": "2026-12-27",
-   "score": 10.0,
-   "desc": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the "
+   "desc": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote attackers to delete directories via the translation_id URL segment. Attackers using "
   },
   {
    "id": "CVE-2026-160180",
@@ -142,25 +112,60 @@
    "desc": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launch"
   },
   {
-   "id": "CVE-2026-160317",
+   "id": "CVE-2026-160556",
    "date": "2026-12-27",
+   "score": 9.1,
+   "desc": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST "
+  },
+  {
+   "id": "CVE-2026-160191",
+   "date": "2026-12-26",
+   "score": 9.8,
+   "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
+  },
+  {
+   "id": "CVE-2026-160190",
+   "date": "2026-12-26",
+   "score": 9.4,
+   "desc": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
+  },
+  {
+   "id": "CVE-2026-160189",
+   "date": "2026-12-26",
+   "score": 9.1,
+   "desc": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
+  },
+  {
+   "id": "CVE-2026-158539",
+   "date": "2026-12-23",
    "score": 10.0,
-   "desc": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Rem"
+   "desc": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be lau"
   },
   {
-   "id": "CVE-2026-160185",
-   "date": "2026-12-27",
-   "score": 9.9,
-   "desc": "A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command in"
+   "id": "CVE-2026-158540",
+   "date": "2026-12-23",
+   "score": 10.0,
+   "desc": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. "
   },
   {
-   "id": "CVE-2026-160307",
-   "date": "2026-12-27",
+   "id": "CVE-2026-158533",
+   "date": "2026-12-23",
    "score": 9.9,
-   "desc": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be "
+   "desc": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buff"
+  },
+  {
+   "id": "CVE-2026-158545",
+   "date": "2026-12-23",
+   "score": 9.6,
+   "desc": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the ar"
   }
  ],
  "advisories": [
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-28"
+  },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -214,11 +219,6 @@
   {
    "title": "Tycon Systems TPDIN-SC48-20",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "OFFIS DCMTK",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
    "date": "2026-12-17"
   }
  ]
