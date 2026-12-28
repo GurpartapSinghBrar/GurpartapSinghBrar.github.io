@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:17:55Z",
+ "updated": "2026-12-28T06:37:59Z",
  "kev": [
   {
    "id": "CVE-2026-156442",
@@ -88,6 +88,48 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-160651",
+   "date": "2026-12-28",
+   "score": 10.0,
+   "desc": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote "
+  },
+  {
+   "id": "CVE-2026-160487",
+   "date": "2026-12-28",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It i"
+  },
+  {
+   "id": "CVE-2026-160464",
+   "date": "2026-12-28",
+   "score": 9.9,
+   "desc": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of th"
+  },
+  {
+   "id": "CVE-2026-160657",
+   "date": "2026-12-28",
+   "score": 9.8,
+   "desc": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and Proce"
+  },
+  {
+   "id": "CVE-2026-160675",
+   "date": "2026-12-28",
+   "score": 9.8,
+   "desc": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can regis"
+  },
+  {
+   "id": "CVE-2026-160465",
+   "date": "2026-12-28",
+   "score": 9.1,
+   "desc": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulati"
+  },
+  {
+   "id": "CVE-2026-160639",
+   "date": "2026-12-28",
+   "score": 9.0,
+   "desc": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a m"
+  },
+  {
    "id": "CVE-2026-160176",
    "date": "2026-12-27",
    "score": 10.0,
@@ -100,6 +142,12 @@
    "desc": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launch"
   },
   {
+   "id": "CVE-2026-160317",
+   "date": "2026-12-27",
+   "score": 10.0,
+   "desc": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Rem"
+  },
+  {
    "id": "CVE-2026-160185",
    "date": "2026-12-27",
    "score": 9.9,
@@ -110,54 +158,6 @@
    "date": "2026-12-27",
    "score": 9.9,
    "desc": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be "
-  },
-  {
-   "id": "CVE-2026-160308",
-   "date": "2026-12-27",
-   "score": 9.9,
-   "desc": "A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack "
-  },
-  {
-   "id": "CVE-2026-160309",
-   "date": "2026-12-27",
-   "score": 9.9,
-   "desc": "A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument compo"
-  },
-  {
-   "id": "CVE-2026-160310",
-   "date": "2026-12-27",
-   "score": 9.9,
-   "desc": "A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceNam"
-  },
-  {
-   "id": "CVE-2026-160551",
-   "date": "2026-12-27",
-   "score": 9.8,
-   "desc": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. A"
-  },
-  {
-   "id": "CVE-2026-160555",
-   "date": "2026-12-27",
-   "score": 9.8,
-   "desc": "brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the "
-  },
-  {
-   "id": "CVE-2026-160196",
-   "date": "2026-12-27",
-   "score": 9.6,
-   "desc": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Perfo"
-  },
-  {
-   "id": "CVE-2026-160242",
-   "date": "2026-12-27",
-   "score": 9.6,
-   "desc": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack ne"
-  },
-  {
-   "id": "CVE-2026-160556",
-   "date": "2026-12-27",
-   "score": 9.1,
-   "desc": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST "
   }
  ],
  "advisories": [
