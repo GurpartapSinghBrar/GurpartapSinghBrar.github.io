@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:29:23Z",
+ "updated": "2026-12-29T07:09:30Z",
  "kev": [
   {
    "id": "CVE-2026-155261",
@@ -88,6 +88,18 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-161356",
+   "date": "2026-12-29",
+   "score": 9.8,
+   "desc": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid use"
+  },
+  {
+   "id": "CVE-2026-161347",
+   "date": "2026-12-29",
+   "score": 9.1,
+   "desc": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, "
+  },
+  {
    "id": "CVE-2026-160954",
    "date": "2026-12-28",
    "score": 9.8,
@@ -146,18 +158,6 @@
    "date": "2026-12-23",
    "score": 10.0,
    "desc": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. "
-  },
-  {
-   "id": "CVE-2026-158533",
-   "date": "2026-12-23",
-   "score": 9.9,
-   "desc": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buff"
-  },
-  {
-   "id": "CVE-2026-158545",
-   "date": "2026-12-23",
-   "score": 9.6,
-   "desc": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the ar"
   }
  ],
  "advisories": [
