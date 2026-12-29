@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-29T07:09:30Z",
+ "updated": "2026-12-29T19:58:43Z",
  "kev": [
+  {
+   "id": "CVE-2026-52728",
+   "title": "pluginsGLPI GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "date": "2026-12-29",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-161211",
+   "title": "Validator Nu.Validator",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "date": "2026-12-29",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-149358",
+   "title": "CAREL boss Supervisors",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "date": "2026-12-29",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2020-15175",
+   "title": "GLPI Project / Teclib GLPI",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "date": "2026-12-29",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-155261",
    "title": "Rocket Software Rocket Terminal Emulator",
@@ -56,37 +84,15 @@
    "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
    "date": "2026-12-22",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2026-138442",
-   "title": "ServiceNow AI Platform",
-   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "date": "2026-12-22",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-155117",
-   "title": "Mitel MiCollab",
-   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-155112",
-   "title": "Mitel MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-155111",
-   "title": "Mitel MiCollab",
-   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-   "date": "2026-12-18",
-   "ransomware": false
   }
  ],
  "nvd": [
+  {
+   "id": "CVE-2026-161499",
+   "date": "2026-12-29",
+   "score": 9.9,
+   "desc": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_ur"
+  },
   {
    "id": "CVE-2026-161356",
    "date": "2026-12-29",
@@ -94,10 +100,52 @@
    "desc": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid use"
   },
   {
+   "id": "CVE-2026-161571",
+   "date": "2026-12-29",
+   "score": 9.8,
+   "desc": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers k"
+  },
+  {
+   "id": "CVE-2026-82515",
+   "date": "2026-12-29",
+   "score": 9.8,
+   "desc": "Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any cred"
+  },
+  {
+   "id": "CVE-2026-162000",
+   "date": "2026-12-29",
+   "score": 9.8,
+   "desc": "upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend/application.ts that leaves the /api/command-executor and /api/log-watcher REST and WebSocket endpoints unprotected by express-basic"
+  },
+  {
+   "id": "CVE-2026-162051",
+   "date": "2026-12-29",
+   "score": 9.8,
+   "desc": "NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role "
+  },
+  {
+   "id": "CVE-2026-162065",
+   "date": "2026-12-29",
+   "score": 9.8,
+   "desc": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attack"
+  },
+  {
+   "id": "CVE-2026-162078",
+   "date": "2026-12-29",
+   "score": 9.8,
+   "desc": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment n"
+  },
+  {
    "id": "CVE-2026-161347",
    "date": "2026-12-29",
    "score": 9.1,
    "desc": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, "
+  },
+  {
+   "id": "CVE-2026-162003",
+   "date": "2026-12-29",
+   "score": 9.1,
+   "desc": "HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the undecoded request URL for the /api/v1/ prefix. Unauthenticat"
   },
   {
    "id": "CVE-2026-160954",
@@ -110,57 +158,14 @@
    "date": "2026-12-28",
    "score": 9.8,
    "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes a"
-  },
-  {
-   "id": "CVE-2026-160960",
-   "date": "2026-12-28",
-   "score": 9.1,
-   "desc": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote attackers to delete directories via the translation_id URL segment. Attackers using "
-  },
-  {
-   "id": "CVE-2026-160180",
-   "date": "2026-12-27",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launch"
-  },
-  {
-   "id": "CVE-2026-160556",
-   "date": "2026-12-27",
-   "score": 9.1,
-   "desc": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST "
-  },
-  {
-   "id": "CVE-2026-160191",
-   "date": "2026-12-26",
-   "score": 9.8,
-   "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
-  },
-  {
-   "id": "CVE-2026-160190",
-   "date": "2026-12-26",
-   "score": 9.4,
-   "desc": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
-  },
-  {
-   "id": "CVE-2026-160189",
-   "date": "2026-12-26",
-   "score": 9.1,
-   "desc": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02."
-  },
-  {
-   "id": "CVE-2026-158539",
-   "date": "2026-12-23",
-   "score": 10.0,
-   "desc": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be lau"
-  },
-  {
-   "id": "CVE-2026-158540",
-   "date": "2026-12-23",
-   "score": 10.0,
-   "desc": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. "
   }
  ],
  "advisories": [
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-29"
+  },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -214,11 +219,6 @@
   {
    "title": "Tozed Kangwei ZLT X300 5G CPE Router",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Tycon Systems TPDIN-SC48-20",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
    "date": "2026-12-17"
   }
  ]
