@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-30T06:31:29Z",
+ "updated": "2026-12-30T19:33:43Z",
  "kev": [
+  {
+   "id": "CVE-2026-94182",
+   "title": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-160619",
+   "title": "PaperCut MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-160618",
+   "title": "PaperCut NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-160616",
+   "title": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-149566",
+   "title": "Broadcom VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-13403",
+   "title": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-107105",
+   "title": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-107101",
+   "title": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "date": "2026-12-30",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-52728",
    "title": "pluginsGLPI GenericObject",
@@ -28,62 +84,6 @@
    "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
    "date": "2026-12-29",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2026-155261",
-   "title": "Rocket Software Rocket Terminal Emulator",
-   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-   "date": "2026-12-28",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-152654",
-   "title": "SonicWall SMA1000 Appliances",
-   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "date": "2026-12-28",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-139968",
-   "title": "Six Apart Movable Type",
-   "name": "Six Apart Movable Type Code Injection Vulnerability",
-   "date": "2026-12-28",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-156442",
-   "title": "Quantum CatDV",
-   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "date": "2026-12-23",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-156441",
-   "title": "Quantum CatDV",
-   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "date": "2026-12-23",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-144980",
-   "title": "Six Apart Movable Type",
-   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "date": "2026-12-23",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-125615",
-   "title": "Six Apart Movable Type",
-   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "date": "2026-12-23",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-145459",
-   "title": "Apple iOS and iPadOS",
-   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "date": "2026-12-22",
-   "ransomware": false
   }
  ],
  "nvd": [
@@ -100,64 +100,64 @@
    "desc": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to in"
   },
   {
-   "id": "CVE-2023-54432",
+   "id": "CVE-2026-162122",
+   "date": "2026-12-30",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such "
+  },
+  {
+   "id": "CVE-2026-162178",
+   "date": "2026-12-30",
+   "score": 9.9,
+   "desc": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes stack-based"
+  },
+  {
+   "id": "CVE-2026-162399",
    "date": "2026-12-30",
    "score": 9.8,
-   "desc": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Att"
+   "desc": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a "
   },
   {
-   "id": "CVE-2026-161531",
-   "date": "2026-12-29",
-   "score": 10.0,
-   "desc": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the a"
-  },
-  {
-   "id": "CVE-2026-161499",
-   "date": "2026-12-29",
-   "score": 9.9,
-   "desc": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_ur"
-  },
-  {
-   "id": "CVE-2026-161356",
-   "date": "2026-12-29",
+   "id": "CVE-2026-162566",
+   "date": "2026-12-30",
    "score": 9.8,
-   "desc": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid use"
+   "desc": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticate"
   },
   {
-   "id": "CVE-2026-161571",
-   "date": "2026-12-29",
+   "id": "CVE-2026-162574",
+   "date": "2026-12-30",
    "score": 9.8,
-   "desc": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers k"
+   "desc": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. Atta"
   },
   {
-   "id": "CVE-2026-82515",
-   "date": "2026-12-29",
+   "id": "CVE-2026-162577",
+   "date": "2026-12-30",
    "score": 9.8,
-   "desc": "Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any cred"
+   "desc": "Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote "
   },
   {
-   "id": "CVE-2026-162000",
-   "date": "2026-12-29",
+   "id": "CVE-2026-162585",
+   "date": "2026-12-30",
    "score": 9.8,
-   "desc": "upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend/application.ts that leaves the /api/command-executor and /api/log-watcher REST and WebSocket endpoints unprotected by express-basic"
+   "desc": "Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/roles.ts assigns roleless Supabase accounts a default role. A"
   },
   {
-   "id": "CVE-2026-162051",
-   "date": "2026-12-29",
+   "id": "CVE-2026-71999",
+   "date": "2026-12-30",
    "score": 9.8,
-   "desc": "NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role "
+   "desc": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation o"
   },
   {
-   "id": "CVE-2026-162065",
-   "date": "2026-12-29",
-   "score": 9.8,
-   "desc": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attack"
+   "id": "CVE-2026-162579",
+   "date": "2026-12-30",
+   "score": 9.4,
+   "desc": "Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list access on the voice-audio bucket. Unauthenticated attackers c"
   },
   {
-   "id": "CVE-2026-162078",
-   "date": "2026-12-29",
-   "score": 9.8,
-   "desc": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment n"
+   "id": "CVE-2026-162192",
+   "date": "2026-12-30",
+   "score": 9.1,
+   "desc": "A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function GetUrlValue in the library /lib/libCfm.so. Executing a manipulation can lead to stack-based buffer overflow. The attack can b"
   }
  ],
  "advisories": [
