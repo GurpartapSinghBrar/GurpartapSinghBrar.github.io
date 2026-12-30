@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:58:43Z",
+ "updated": "2026-12-30T06:31:29Z",
  "kev": [
   {
    "id": "CVE-2026-52728",
@@ -88,6 +88,30 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-161538",
+   "date": "2026-12-30",
+   "score": 10.0,
+   "desc": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credential"
+  },
+  {
+   "id": "CVE-2026-161581",
+   "date": "2026-12-30",
+   "score": 10.0,
+   "desc": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to in"
+  },
+  {
+   "id": "CVE-2023-54432",
+   "date": "2026-12-30",
+   "score": 9.8,
+   "desc": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Att"
+  },
+  {
+   "id": "CVE-2026-161531",
+   "date": "2026-12-29",
+   "score": 10.0,
+   "desc": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the a"
+  },
+  {
    "id": "CVE-2026-161499",
    "date": "2026-12-29",
    "score": 9.9,
@@ -134,30 +158,6 @@
    "date": "2026-12-29",
    "score": 9.8,
    "desc": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment n"
-  },
-  {
-   "id": "CVE-2026-161347",
-   "date": "2026-12-29",
-   "score": 9.1,
-   "desc": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, "
-  },
-  {
-   "id": "CVE-2026-162003",
-   "date": "2026-12-29",
-   "score": 9.1,
-   "desc": "HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the undecoded request URL for the /api/v1/ prefix. Unauthenticat"
-  },
-  {
-   "id": "CVE-2026-160954",
-   "date": "2026-12-28",
-   "score": 9.8,
-   "desc": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a"
-  },
-  {
-   "id": "CVE-2026-160777",
-   "date": "2026-12-28",
-   "score": 9.8,
-   "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes a"
   }
  ],
  "advisories": [
