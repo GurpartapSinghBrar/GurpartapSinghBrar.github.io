@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-31T06:24:08Z",
+ "updated": "2026-12-31T19:51:51Z",
  "kev": [
+  {
+   "id": "CVE-2026-160777",
+   "title": "Halo Service Solutions HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-31",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-94182",
    "title": "PaperCut NG/MF",
@@ -77,13 +84,6 @@
    "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
    "date": "2026-12-29",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2020-15175",
-   "title": "GLPI Project / Teclib GLPI",
-   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-   "date": "2026-12-29",
-   "ransomware": false
   }
  ],
  "nvd": [
@@ -92,6 +92,24 @@
    "date": "2026-12-31",
    "score": 10.0,
    "desc": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function power_control_api of the file platform/adcs/power_ctrl.c of the compon"
+  },
+  {
+   "id": "CVE-2026-162739",
+   "date": "2026-12-31",
+   "score": 10.0,
+   "desc": "A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1_SetIpv4StaticIp/Lan2_SetIpv4StaticIp of the file /app/Web/Server/ArmAngstromInstructionSet.js of the compo"
+  },
+  {
+   "id": "CVE-2026-162740",
+   "date": "2026-12-31",
+   "score": 10.0,
+   "desc": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface"
+  },
+  {
+   "id": "CVE-2026-162750",
+   "date": "2026-12-31",
+   "score": 9.9,
+   "desc": "A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by this issue is some unknown functionality of the file tcpdump.cgi. Performing a manipulation of the argument iface results in os comm"
   },
   {
    "id": "CVE-2022-51038",
@@ -112,55 +130,42 @@
    "desc": "MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressio"
   },
   {
-   "id": "CVE-2026-162819",
+   "id": "CVE-2026-163464",
    "date": "2026-12-31",
-   "score": 9.3,
-   "desc": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influence"
+   "score": 9.8,
+   "desc": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers ca"
   },
   {
-   "id": "CVE-2026-162826",
+   "id": "CVE-2026-163465",
    "date": "2026-12-31",
-   "score": 9.3,
-   "desc": "BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can s"
+   "score": 9.8,
+   "desc": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated re"
   },
   {
-   "id": "CVE-2026-162891",
+   "id": "CVE-2026-163473",
    "date": "2026-12-31",
-   "score": 9.1,
-   "desc": "LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified provider emails during Discord or OpenID login. Attackers can"
+   "score": 9.8,
+   "desc": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. Unauthenticated attacker"
   },
   {
-   "id": "CVE-2026-162896",
+   "id": "CVE-2026-163474",
    "date": "2026-12-31",
-   "score": 9.1,
-   "desc": "OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPat"
+   "score": 9.8,
+   "desc": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers k"
   },
   {
-   "id": "CVE-2026-162910",
+   "id": "CVE-2026-163527",
    "date": "2026-12-31",
-   "score": 9.0,
-   "desc": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view "
-  },
-  {
-   "id": "CVE-2026-161538",
-   "date": "2026-12-30",
-   "score": 10.0,
-   "desc": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credential"
-  },
-  {
-   "id": "CVE-2026-161581",
-   "date": "2026-12-30",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to in"
-  },
-  {
-   "id": "CVE-2026-162122",
-   "date": "2026-12-30",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such "
+   "score": 9.8,
+   "desc": "MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers to access the server because start_server binds to all interfaces while MONAI_LABEL_AUTH_ENAB"
   }
  ],
  "advisories": [
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "date": "2026-12-31"
+  },
   {
    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
@@ -214,11 +219,6 @@
   {
    "title": "Tenda Technology Co. HG15",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "date": "2026-12-17"
   }
  ]
