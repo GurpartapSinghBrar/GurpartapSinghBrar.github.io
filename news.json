@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:51:51Z",
+ "updated": "2027-01-01T06:56:51Z",
  "kev": [
   {
    "id": "CVE-2026-160777",
@@ -88,6 +88,24 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-163740",
+   "date": "2027-01-01",
+   "score": 9.8,
+   "desc": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a lo"
+  },
+  {
+   "id": "CVE-2026-163741",
+   "date": "2027-01-01",
+   "score": 9.1,
+   "desc": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attacker"
+  },
+  {
+   "id": "CVE-2026-163768",
+   "date": "2027-01-01",
+   "score": 9.1,
+   "desc": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset token"
+  },
+  {
    "id": "CVE-2026-162635",
    "date": "2026-12-31",
    "score": 10.0,
@@ -106,10 +124,22 @@
    "desc": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface"
   },
   {
+   "id": "CVE-2026-162960",
+   "date": "2026-12-31",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to"
+  },
+  {
    "id": "CVE-2026-162750",
    "date": "2026-12-31",
    "score": 9.9,
    "desc": "A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by this issue is some unknown functionality of the file tcpdump.cgi. Performing a manipulation of the argument iface results in os comm"
+  },
+  {
+   "id": "CVE-2026-162950",
+   "date": "2026-12-31",
+   "score": 9.9,
+   "desc": "A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability is the function fromSetWirelessRepeat of the file /goform/WifiExtraSet. This manipulation of the argument wpapsk_crypto causes buff"
   },
   {
    "id": "CVE-2022-51038",
@@ -128,36 +158,6 @@
    "date": "2026-12-31",
    "score": 9.8,
    "desc": "MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressio"
-  },
-  {
-   "id": "CVE-2026-163464",
-   "date": "2026-12-31",
-   "score": 9.8,
-   "desc": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers ca"
-  },
-  {
-   "id": "CVE-2026-163465",
-   "date": "2026-12-31",
-   "score": 9.8,
-   "desc": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated re"
-  },
-  {
-   "id": "CVE-2026-163473",
-   "date": "2026-12-31",
-   "score": 9.8,
-   "desc": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. Unauthenticated attacker"
-  },
-  {
-   "id": "CVE-2026-163474",
-   "date": "2026-12-31",
-   "score": 9.8,
-   "desc": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers k"
-  },
-  {
-   "id": "CVE-2026-163527",
-   "date": "2026-12-31",
-   "score": 9.8,
-   "desc": "MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers to access the server because start_server binds to all interfaces while MONAI_LABEL_AUTH_ENAB"
   }
  ],
  "advisories": [
