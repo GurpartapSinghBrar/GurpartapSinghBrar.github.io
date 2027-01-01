@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:56:51Z",
+ "updated": "2027-01-01T19:53:13Z",
  "kev": [
   {
    "id": "CVE-2026-160777",
@@ -94,6 +94,36 @@
    "desc": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a lo"
   },
   {
+   "id": "CVE-2026-163905",
+   "date": "2027-01-01",
+   "score": 9.8,
+   "desc": "NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values._"
+  },
+  {
+   "id": "CVE-2027-26730",
+   "date": "2027-01-01",
+   "score": 9.8,
+   "desc": "Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attacker"
+  },
+  {
+   "id": "CVE-2027-26756",
+   "date": "2027-01-01",
+   "score": 9.8,
+   "desc": "Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration a"
+  },
+  {
+   "id": "CVE-2026-163973",
+   "date": "2027-01-01",
+   "score": 9.8,
+   "desc": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can regi"
+  },
+  {
+   "id": "CVE-2027-26760",
+   "date": "2027-01-01",
+   "score": 9.8,
+   "desc": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attacke"
+  },
+  {
    "id": "CVE-2026-163741",
    "date": "2027-01-01",
    "score": 9.1,
@@ -106,58 +136,28 @@
    "desc": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset token"
   },
   {
+   "id": "CVE-2026-163919",
+   "date": "2027-01-01",
+   "score": 9.1,
+   "desc": "jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share link to manipulate files via unvalidated chunked upload identifiers. Attackers can "
+  },
+  {
+   "id": "CVE-2026-163951",
+   "date": "2027-01-01",
+   "score": 9.1,
+   "desc": "HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying unvalidated Video name input used as base_output. Attackers ca"
+  },
+  {
+   "id": "CVE-2026-163975",
+   "date": "2027-01-01",
+   "score": 9.1,
+   "desc": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers "
+  },
+  {
    "id": "CVE-2026-162635",
    "date": "2026-12-31",
    "score": 10.0,
    "desc": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function power_control_api of the file platform/adcs/power_ctrl.c of the compon"
-  },
-  {
-   "id": "CVE-2026-162739",
-   "date": "2026-12-31",
-   "score": 10.0,
-   "desc": "A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1_SetIpv4StaticIp/Lan2_SetIpv4StaticIp of the file /app/Web/Server/ArmAngstromInstructionSet.js of the compo"
-  },
-  {
-   "id": "CVE-2026-162740",
-   "date": "2026-12-31",
-   "score": 10.0,
-   "desc": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface"
-  },
-  {
-   "id": "CVE-2026-162960",
-   "date": "2026-12-31",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to"
-  },
-  {
-   "id": "CVE-2026-162750",
-   "date": "2026-12-31",
-   "score": 9.9,
-   "desc": "A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by this issue is some unknown functionality of the file tcpdump.cgi. Performing a manipulation of the argument iface results in os comm"
-  },
-  {
-   "id": "CVE-2026-162950",
-   "date": "2026-12-31",
-   "score": 9.9,
-   "desc": "A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability is the function fromSetWirelessRepeat of the file /goform/WifiExtraSet. This manipulation of the argument wpapsk_crypto causes buff"
-  },
-  {
-   "id": "CVE-2022-51038",
-   "date": "2026-12-31",
-   "score": 9.8,
-   "desc": "Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens with"
-  },
-  {
-   "id": "CVE-2026-162879",
-   "date": "2026-12-31",
-   "score": 9.8,
-   "desc": "Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints that allows attackers to read any file under the files/ root via ../ sequences in the file param"
-  },
-  {
-   "id": "CVE-2026-162911",
-   "date": "2026-12-31",
-   "score": 9.8,
-   "desc": "MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressio"
   }
  ],
  "advisories": [
