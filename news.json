@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:53:13Z",
+ "updated": "2027-01-02T06:19:18Z",
  "kev": [
   {
    "id": "CVE-2026-160777",
@@ -88,6 +88,24 @@
  ],
  "nvd": [
   {
+   "id": "CVE-2026-163814",
+   "date": "2027-01-02",
+   "score": 9.9,
+   "desc": "A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. Affected by this issue is some unknown functionality of the file /htdocs/cgibin of the component SEAMA Firmware Upload Handler. Executing a manipulation can "
+  },
+  {
+   "id": "CVE-2026-163802",
+   "date": "2027-01-01",
+   "score": 10.0,
+   "desc": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack c"
+  },
+  {
+   "id": "CVE-2026-163799",
+   "date": "2027-01-01",
+   "score": 9.9,
+   "desc": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command"
+  },
+  {
    "id": "CVE-2026-163740",
    "date": "2027-01-01",
    "score": 9.8,
@@ -124,6 +142,12 @@
    "desc": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attacke"
   },
   {
+   "id": "CVE-2026-156503",
+   "date": "2027-01-01",
+   "score": 9.8,
+   "desc": "The TranslatePress \u2013 Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-a"
+  },
+  {
    "id": "CVE-2026-163741",
    "date": "2027-01-01",
    "score": 9.1,
@@ -134,30 +158,6 @@
    "date": "2027-01-01",
    "score": 9.1,
    "desc": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset token"
-  },
-  {
-   "id": "CVE-2026-163919",
-   "date": "2027-01-01",
-   "score": 9.1,
-   "desc": "jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share link to manipulate files via unvalidated chunked upload identifiers. Attackers can "
-  },
-  {
-   "id": "CVE-2026-163951",
-   "date": "2027-01-01",
-   "score": 9.1,
-   "desc": "HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying unvalidated Video name input used as base_output. Attackers ca"
-  },
-  {
-   "id": "CVE-2026-163975",
-   "date": "2027-01-01",
-   "score": 9.1,
-   "desc": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers "
-  },
-  {
-   "id": "CVE-2026-162635",
-   "date": "2026-12-31",
-   "score": 10.0,
-   "desc": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function power_control_api of the file platform/adcs/power_ctrl.c of the compon"
   }
  ],
  "advisories": [
